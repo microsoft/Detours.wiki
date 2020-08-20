@@ -22,7 +22,7 @@ Error codes
 
 The function sets one of the following error codes if it was unable to
 find the necessary payload or restore the import table. The error code
-may be retrived after the function has returned by calling
+may be retrieved after the function has returned by calling
 `GetLastError`.
 
 **ERROR\_MOD\_NOT\_FOUND**
@@ -34,7 +34,7 @@ Remarks
 The
 [`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx)
 API modifies the in-memory import table of the target PE binary program
-in the new process it creates. For correct application compatibilty, the
+in the new process it creates. For correct application compatibility, the
 changes to the import table should be removed before the application
 runs. To remove these changes,
 [`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx)
