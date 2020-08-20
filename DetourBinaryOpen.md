@@ -26,7 +26,7 @@ Error codes
 -----------
 
 The function sets the following error code, if appropriate. The error
-code may be retrived after the function has returned by calling
+code may be retrieved after the function has returned by calling
 `GetLastError`.
 
 **ERROR\_OUT\_OF\_MEMORY**
