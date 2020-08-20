@@ -93,6 +93,11 @@ For example, you can use the command line:
 
 `windbg -o withdll.exe -d:mydll.dll myexe.exe`
 
+It is also possible to debug child process startup in Visual Studio by using the [Microsoft Child Process Debugging Power Tool](https://marketplace.visualstudio.com/items?itemName=vsdbgplat.MicrosoftChildProcessDebuggingPowerTool) extension.
+Once installed you'll need to enable child process debugging using the extension, detailed instructions on how to achieve
+this can be found in the [blog post](https://devblogs.microsoft.com/devops/introducing-the-child-process-debugging-power-tool/)
+announcing the extension.
+
 ### *Why does my code act differently under a debugger?*
 
 Debuggers insert breakpoints by replacing function code with break
