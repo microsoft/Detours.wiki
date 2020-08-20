@@ -36,7 +36,7 @@ Error codes
 -----------
 
 The function sets one of the following error codes if it was unable to
-search the module for the target payload. The error code may be retrived
+search the module for the target payload. The error code may be retrieved
 after the function has returned by calling `GetLastError`.
 
 **ERROR\_BAD\_EXE\_FORMAT**
@@ -56,7 +56,7 @@ a module. Payloads can either be created at compile link time, see the
 [Einst](SampleEinst), or can be inserted it an existing binary using
 the [DetourBinarySetPayload](DetourBinarySetPayload) API.
 
-For more information on binary editing with Detours and paylods, see
+For more information on binary editing with Detours and payloads, see
 [Payloads and DLL Import Editing](OverviewPayloads) in the [Detours
 Overview](Home).
 
