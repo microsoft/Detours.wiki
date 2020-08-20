@@ -36,6 +36,7 @@ APIs For Accessing Loaded Binaries and Payloads
 -   [DetourEnumerateImport](DetourEnumerateImports)
 -   [DetourEnumerateImportEx](DetourEnumerateImportsEx)
 -   [DetourFindPayload](DetourFindPayload)
+-   [DetourFindPayloadEx](DetourFindPayloadEx)
 -   [DetourGetContainingModule](DetourGetContainingModule)
 -   [DetourGetSizeOfPayloads](DetourGetSizeOfPayloads)
 
