@@ -5,9 +5,9 @@ Begin a new transaction for attaching or detaching detours.
 
 Definition
 ----------
-
->     LONG DetourTransactionBegin(VOID);
-
+```cpp
+LONG DetourTransactionBegin(VOID);
+```
 Return value
 ------------
 
