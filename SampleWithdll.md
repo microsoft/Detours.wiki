@@ -12,6 +12,8 @@ contain a exported function with ordinal \#1. For more information, see
 the [DetourCreateProcessWithDlls](DetourCreateProcessWithDlls)
 API.
 
+Source is located in the [/samples/withdll](https://github.com/microsoft/Detours/tree/master/samples/withdll/) directory.
+
 Related Samples
 ---------------
 
