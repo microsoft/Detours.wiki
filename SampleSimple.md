@@ -8,6 +8,8 @@ number of ticks spent sleeping.
 The Simple example is described in more detail in [Using
 Detours](Home).
 
+Source is located in the [/samples/simple](https://github.com/microsoft/Detours/tree/master/samples/simple/) directory.
+
 Uses
 ----
 
