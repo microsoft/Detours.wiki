@@ -15,7 +15,8 @@ BOOL DetourRestoreAfterWith(VOID);
 Return value
 ------------
 
-Returns true if the necessary payload was found and the restore succeeded.
+Returns `TRUE` if the necessary payload was found and the restore succeeded;
+otherwise, returns `FALSE`.
 
 Error codes
 -----------

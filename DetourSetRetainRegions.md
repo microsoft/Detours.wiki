@@ -16,8 +16,8 @@ BOOL DetourSetRetainRegions(
 Return value
 ------------
 
-Returns true if Detours was previously retaining unused trampoline
-regions.
+Returns `TRUE` if Detours was previously retaining unused trampoline
+regions; otherwise, returns `FALSE`.
 
 Parameters
 ----------

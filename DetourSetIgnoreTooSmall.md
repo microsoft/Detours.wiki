@@ -16,8 +16,8 @@ BOOL DetourSetIgnoreTooSmall(
 Return value
 ------------
 
-Returns true if Detours was previously ignoring failures to detour
-target functions too smal for detouring.
+Returns `TRUE` if Detours was previously ignoring failures to detour
+target functions too small for detouring; otherwise, returns `FALSE`.
 
 Parameters
 ----------
