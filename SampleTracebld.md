@@ -8,6 +8,8 @@ instrumentation and aggregates the results for the child and its
 children. Output from the children is delivered to the parent process
 via a named pipe created by the parent.
 
+Source is located in the [/samples/tracebld](https://github.com/microsoft/Detours/tree/master/samples/tracebld/) directory.
+
 Uses
 ----
 
