@@ -6,9 +6,11 @@ Return the entry point for a module..
 Definition
 ----------
 
->     PVOID DetourGetEntryPoint(
->         _In_opt_ HMODULE hModule
->         );
+```cpp
+PVOID DetourGetEntryPoint(
+    _In_opt_ HMODULE hModule
+);
+```
 
 Parameters
 ----------

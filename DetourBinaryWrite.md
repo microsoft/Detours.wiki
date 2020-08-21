@@ -6,10 +6,12 @@ Write an updated binary to a file.
 Definition
 ----------
 
->     BOOL DetourBinaryWrite(
->         _In_ PDETOUR_BINARY pBinary,
->         _In_ HANDLE hFile
->         );
+```cpp
+BOOL DetourBinaryWrite(
+    _In_ PDETOUR_BINARY pBinary,
+    _In_ HANDLE hFile
+);
+```
 
 Parameters
 ----------

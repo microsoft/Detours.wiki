@@ -7,9 +7,11 @@ individual detour function.
 Definition
 ----------
 
->     BOOL DetourSetIgnoreTooSmall(
->         _In_ BOOL fIgnore
->         );
+```cpp
+BOOL DetourSetIgnoreTooSmall(
+    _In_ BOOL fIgnore
+);
+```
 
 Return value
 ------------

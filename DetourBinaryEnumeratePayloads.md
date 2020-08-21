@@ -6,15 +6,17 @@ Enumerate the payloads in a binary.
 Definition
 ----------
 
->     _Writable_bytes_(*pcbData)
->     _Readable_bytes_(*pcbData)
->     _Success_(return != NULL)
->     PVOID DetourBinaryEnumeratePayloads(
->         _In_      PDETOUR_BINARY pBinary,
->         _Out_opt_ GUID * pGuid,
->         _Out_     DWORD * pcbData,
->         _Inout_   DWORD * pnIterator
->         );
+```cpp
+_Writable_bytes_(*pcbData)
+_Readable_bytes_(*pcbData)
+_Success_(return != NULL)
+PVOID DetourBinaryEnumeratePayloads(
+    _In_      PDETOUR_BINARY pBinary,
+    _Out_opt_ GUID * pGuid,
+    _Out_     DWORD * pcbData,
+    _Inout_   DWORD * pnIterator
+);
+```
 
 Parameters
 ----------

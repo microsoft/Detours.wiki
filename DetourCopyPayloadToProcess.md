@@ -6,12 +6,14 @@ Copy a payload into a target process.
 Definition
 ----------
 
->     BOOL DetourCopyPayloadToProcess(
->         _In_                     HANDLE hProcess,
->         _In_                     REFGUID rguid,
->         _In_reads_bytes_(cbData) PVOID pvData,
->         _In_                     DWORD cbData
->         );
+```cpp
+BOOL DetourCopyPayloadToProcess(
+    _In_                     HANDLE hProcess,
+    _In_                     REFGUID rguid,
+    _In_reads_bytes_(cbData) PVOID pvData,
+    _In_                     DWORD cbData
+);
+```
 
 Parameters
 ----------

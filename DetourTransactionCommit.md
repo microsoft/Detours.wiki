@@ -6,7 +6,9 @@ Commit the current transaction.
 Definition
 ----------
 
->     LONG DetourTransactionCommit(VOID);
+```cpp
+LONG DetourTransactionCommit(VOID);
+```
 
 Return value
 ------------

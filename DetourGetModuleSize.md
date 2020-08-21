@@ -6,9 +6,11 @@ Return the load size of a module.
 Definition
 ----------
 
->     ULONG DetourGetModuleSize(
->         _In_ HMODULE hModule
->         );
+```cpp
+ULONG DetourGetModuleSize(
+    _In_ HMODULE hModule
+);
+```
 
 Parameters
 ----------

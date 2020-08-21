@@ -6,9 +6,11 @@ Enlist a thread for update in the current transaction.
 Definition
 ----------
 
->     LONG DetourUpdateThread(
->         _In_ HANDLE hThread
->         );
+```cpp
+LONG DetourUpdateThread(
+    _In_ HANDLE hThread
+);
+```
 
 Parameters
 ----------

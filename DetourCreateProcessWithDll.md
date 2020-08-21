@@ -25,7 +25,7 @@ BOOL DetourCreateProcessWithDll(
     _Out_       LPPROCESS_INFORMATION lpProcessInformation,
     _In_        LPCSTR lpDllName,
     _In_opt_    PDETOUR_CREATE_PROCESS_ROUTINEW pfCreateProcessW
-    );
+);
 ```
 
 Parameters

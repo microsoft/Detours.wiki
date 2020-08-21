@@ -6,10 +6,12 @@ Detach a detour from a target function.
 Definition
 ----------
 
->     LONG DetourDetach(
->         _Inout_ PVOID * ppPointer,
->         _In_    PVOID pDetour
->         );
+```cpp
+LONG DetourDetach(
+    _Inout_ PVOID * ppPointer,
+    _In_    PVOID pDetour
+);
+```
 
 Parameters
 ----------

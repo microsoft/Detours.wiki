@@ -6,9 +6,11 @@ Enumerate the PE binaries in a process.
 Definition
 ----------
 
->     HMODULE DetourEnumerateModules(
->         _In_opt_ HMODULE hModuleLast
->         );
+```cpp
+HMODULE DetourEnumerateModules(
+    _In_opt_ HMODULE hModuleLast
+);
+```
 
 Parameters
 ----------

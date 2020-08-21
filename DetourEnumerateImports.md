@@ -6,12 +6,14 @@ Enumerate imports from a module.
 Definition
 ----------
 
->     BOOL DetourEnumerateImports(
->         _In_opt_ HMODULE hModule,
->         _In_opt_ PVOID pContext,
->         _In_opt_ PF_DETOUR_IMPORT_FILE_CALLBACK pfImportFile,
->         _In_opt_ PF_DETOUR_IMPORT_FUNC_CALLBACK pfImportFunc
->         );
+```cpp
+BOOL DetourEnumerateImports(
+    _In_opt_ HMODULE hModule,
+    _In_opt_ PVOID pContext,
+    _In_opt_ PF_DETOUR_IMPORT_FILE_CALLBACK pfImportFile,
+    _In_opt_ PF_DETOUR_IMPORT_FUNC_CALLBACK pfImportFunc
+);
+```
 
 Parameters
 ----------

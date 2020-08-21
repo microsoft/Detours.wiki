@@ -6,10 +6,12 @@ Find the address of a target function by name.
 Definition
 ----------
 
->     PVOID DetourFindFunction(
->         _In_ LPCSTR pszModule,
->         _In_ LPCSTR pszFunction
->         );
+```cpp
+PVOID DetourFindFunction(
+    _In_ LPCSTR pszModule,
+    _In_ LPCSTR pszFunction
+);
+```
 
 Parameters
 ----------

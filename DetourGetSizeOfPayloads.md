@@ -6,9 +6,11 @@ Return the size of all payloads within a module.
 Definition
 ----------
 
->     DWORD DetourGetSizeOfPayloads(
->         _In_ HMODULE hModule
->         );
+```cpp
+DWORD DetourGetSizeOfPayloads(
+    _In_ HMODULE hModule
+);
+```
 
 Parameters
 ----------

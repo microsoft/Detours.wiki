@@ -7,9 +7,11 @@ trampolines have been released.
 Definition
 ----------
 
->     BOOL DetourSetRetainRegions(
->         _In_ BOOL fRetain
->         );
+```cpp
+BOOL DetourSetRetainRegions(
+    _In_ BOOL fRetain
+);
+```
 
 Return value
 ------------

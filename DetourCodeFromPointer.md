@@ -6,10 +6,12 @@ Return a pointer to the code that implements a function pointer.
 Definition
 ----------
 
->     PVOID DetourCodeFromPointer(
->         _In_      PVOID pPointer,
->         _Out_opt_ PVOID *ppGlobals
->         );
+```cpp
+PVOID DetourCodeFromPointer(
+    _In_      PVOID pPointer,
+    _Out_opt_ PVOID *ppGlobals
+);
+```
 
 Parameters
 ----------

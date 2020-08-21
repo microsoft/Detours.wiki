@@ -7,9 +7,11 @@ the [DetourBinaryEditImports](DetourEnumerateExports) API.
 Definition
 ----------
 
->     BOOL BinaryCommitCallback(
->         _In_opt_ PVOID pContext
->         );
+```cpp
+BOOL BinaryCommitCallback(
+    _In_opt_ PVOID pContext
+);
+```
 
 Parameters
 ----------

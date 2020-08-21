@@ -10,12 +10,14 @@ except here the last parameter points to the entry in the IAT.
 Definition
 ----------
 
->     BOOL ImportFuncCallbackEx(
->         _In_opt_ PVOID pContext,
->         _In_     ULONG nOrdinal,
->         _In_opt_ PCSTR pszName,
->         _In_opt_ PVOID *pvFunc
->         );
+```cpp
+BOOL ImportFuncCallbackEx(
+    _In_opt_ PVOID pContext,
+    _In_     ULONG nOrdinal,
+    _In_opt_ PCSTR pszName,
+    _In_opt_ PVOID *pvFunc
+);
+```
 
 Parameters
 ----------

@@ -6,12 +6,14 @@ Attach a payload to a binary.
 Definition
 ----------
 
->     PVOID DetourBinarySetPayload(
->         _In_                   PDETOUR_BINARY pBinary,
->         _In_                   REFGUID rguid,
->         _In_reads_opt_(cbData) PVOID pData,
->         _In_                   DWORD cbData
->         );
+```cpp
+PVOID DetourBinarySetPayload(
+    _In_                   PDETOUR_BINARY pBinary,
+    _In_                   REFGUID rguid,
+    _In_reads_opt_(cbData) PVOID pData,
+    _In_                   DWORD cbData
+);
+```
 
 Parameters
 ----------

@@ -6,14 +6,16 @@ Find a payload within a binary.
 Definition
 ----------
 
->     _Writable_bytes_(*pcbData)
->     _Readable_bytes_(*pcbData)
->     _Success_(return != NULL)
->     PVOID DetourBinaryFindPayload(
->         _In_  PDETOUR_BINARY pBinary,
->         _In_  REFGUID rguid,
->         _Out_ DWORD * pcbData
->         );
+```cpp
+_Writable_bytes_(*pcbData)
+_Readable_bytes_(*pcbData)
+_Success_(return != NULL)
+PVOID DetourBinaryFindPayload(
+    _In_  PDETOUR_BINARY pBinary,
+    _In_  REFGUID rguid,
+    _Out_ DWORD * pcbData
+);
+```
 
 Parameters
 ----------

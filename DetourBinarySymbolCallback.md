@@ -8,15 +8,17 @@ table using the
 Definition
 ----------
 
->     BOOL BinarySymbolCallback(
->         _In_opt_                  PVOID pContext,
->         _In_                      ULONG nOrigOrdinal,
->         _In_                      ULONG nOrdinal,
->         _Out_                     ULONG * pnOutOrdinal,
->         _In_opt_                  PCSTR pszOrigSymbol,
->         _In_opt_                  PCSTR pszSymbol,
->         _Outptr_result_maybenull_ PCSTR *ppszOutSymbol
->         );
+```cpp
+BOOL BinarySymbolCallback(
+    _In_opt_                  PVOID pContext,
+    _In_                      ULONG nOrigOrdinal,
+    _In_                      ULONG nOrdinal,
+    _Out_                     ULONG * pnOutOrdinal,
+    _In_opt_                  PCSTR pszOrigSymbol,
+    _In_opt_                  PCSTR pszSymbol,
+    _Outptr_result_maybenull_ PCSTR *ppszOutSymbol
+);
+```
 
 Parameters
 ----------

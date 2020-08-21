@@ -6,11 +6,13 @@ Enumerate exports from a module.
 Definition
 ----------
 
->     BOOL DetourEnumerateExports(
->         _In_     HMODULE hModule,
->         _In_opt_ PVOID pContext,
->         _In_     PF_DETOUR_ENUMERATE_EXPORT_CALLBACK pfExport
->         );
+```cpp
+BOOL DetourEnumerateExports(
+    _In_     HMODULE hModule,
+    _In_opt_ PVOID pContext,
+    _In_     PF_DETOUR_ENUMERATE_EXPORT_CALLBACK pfExport
+);
+```
 
 Parameters
 ----------

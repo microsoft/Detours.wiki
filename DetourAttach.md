@@ -6,10 +6,12 @@ Attach a detour to a target function.
 Definition
 ----------
 
->     LONG DetourAttach(
->         _Inout_ PVOID * ppPointer,
->         _In_    PVOID pDetour
->         );
+```cpp
+LONG DetourAttach(
+    _Inout_ PVOID * ppPointer,
+    _In_    PVOID pDetour
+);
+```
 
 Parameters
 ----------

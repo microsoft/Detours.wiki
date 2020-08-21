@@ -9,7 +9,9 @@ with
 Definition
 ----------
 
->     BOOL DetourRestoreAfterWith(VOID);
+```cpp
+BOOL DetourRestoreAfterWith(VOID);
+```
 
 Return value
 ------------

@@ -6,9 +6,11 @@ Remove all edits by Detours of the binary's import table.
 Definition
 ----------
 
->     BOOL DetourBinaryResetImports(
->         _In_ PDETOUR_BINARY pBinary
->         );
+```cpp
+BOOL DetourBinaryResetImports(
+    _In_ PDETOUR_BINARY pBinary
+);
+```
 
 Parameters
 ----------

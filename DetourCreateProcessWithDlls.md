@@ -10,21 +10,23 @@ Replaces
 Definition
 ----------
 
->     BOOL DetourCreateProcessWithDlls(
->         _In_opt_          LPCTSTR lpApplicationName,
->         _Inout_opt_       LPTSTR lpCommandLine,
->         _In_opt_          LPSECURITY_ATTRIBUTES lpProcessAttributes,
->         _In_opt_          LPSECURITY_ATTRIBUTES lpThreadAttributes,
->         _In_              BOOL bInheritHandles,
->         _In_              DWORD dwCreationFlags,
->         _In_opt_          LPVOID lpEnvironment,
->         _In_opt_          LPCTSTR lpCurrentDirectory,
->         _In_              LPSTARTUPINFOW lpStartupInfo,
->         _Out_             LPPROCESS_INFORMATION lpProcessInformation,
->         _In_              DWORD nDlls,
->         _In_reads_(nDlls) LPCSTR *rlpDlls,
->         _In_opt_          PDETOUR_CREATE_PROCESS_ROUTINEW pfCreateProcessW
->         );
+```cpp
+BOOL DetourCreateProcessWithDlls(
+    _In_opt_          LPCTSTR lpApplicationName,
+    _Inout_opt_       LPTSTR lpCommandLine,
+    _In_opt_          LPSECURITY_ATTRIBUTES lpProcessAttributes,
+    _In_opt_          LPSECURITY_ATTRIBUTES lpThreadAttributes,
+    _In_              BOOL bInheritHandles,
+    _In_              DWORD dwCreationFlags,
+    _In_opt_          LPVOID lpEnvironment,
+    _In_opt_          LPCTSTR lpCurrentDirectory,
+    _In_              LPSTARTUPINFOW lpStartupInfo,
+    _Out_             LPPROCESS_INFORMATION lpProcessInformation,
+    _In_              DWORD nDlls,
+    _In_reads_(nDlls) LPCSTR *rlpDlls,
+    _In_opt_          PDETOUR_CREATE_PROCESS_ROUTINEW pfCreateProcessW
+);
+```
 
 Parameters
 ----------

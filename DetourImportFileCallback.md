@@ -7,12 +7,13 @@ Pointer to function called once for each file enumerated by
 Definition
 ----------
 
->     BOOL ImportFileCallback(
->         _In_opt_ PVOID pContext,
->         _In_opt_ HMODULE nOrdinal,
->         _In_opt_ LPCSTR pszName
->         );
-
+```cpp
+BOOL ImportFileCallback(
+    _In_opt_ PVOID pContext,
+    _In_opt_ HMODULE nOrdinal,
+    _In_opt_ LPCSTR pszName
+);
+```
 Parameters
 ----------
 

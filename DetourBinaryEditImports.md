@@ -6,14 +6,16 @@ Edit the import tables of a binary.
 Definition
 ----------
 
->     BOOL DetourBinaryEditImports(
->         _In_     PDETOUR_BINARY pBinary,
->         _In_opt_ PVOID pContext,
->         _In_opt_ PF_DETOUR_BINARY_BYWAY_CALLBACK pfByway,
->         _In_opt_ PF_DETOUR_BINARY_FILE_CALLBACK pfFile,
->         _In_opt_ PF_DETOUR_BINARY_SYMBOL_CALLBACK pfSymbol,
->         _In_opt_ PF_DETOUR_BINARY_COMMIT_CALLBACK pfFinal
->         );
+```cpp
+BOOL DetourBinaryEditImports(
+    _In_     PDETOUR_BINARY pBinary,
+    _In_opt_ PVOID pContext,
+    _In_opt_ PF_DETOUR_BINARY_BYWAY_CALLBACK pfByway,
+    _In_opt_ PF_DETOUR_BINARY_FILE_CALLBACK pfFile,
+    _In_opt_ PF_DETOUR_BINARY_SYMBOL_CALLBACK pfSymbol,
+    _In_opt_ PF_DETOUR_BINARY_COMMIT_CALLBACK pfFinal
+);
+```
 
 Parameters
 ----------

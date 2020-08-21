@@ -7,12 +7,14 @@ Pointer to function called once for each export enumerated by
 Definition
 ----------
 
->     BOOL EnumerateExportCallback(
->         _In_opt_ PVOID pContext,
->         _In_     ULONG nOrdinal,
->         _In_opt_ LPCSTR pszName,
->         _In_opt_ PVOID pCode
->         );
+```cpp
+BOOL EnumerateExportCallback(
+    _In_opt_ PVOID pContext,
+    _In_     ULONG nOrdinal,
+    _In_opt_ LPCSTR pszName,
+    _In_opt_ PVOID pCode
+);
+```
 
 Parameters
 ----------

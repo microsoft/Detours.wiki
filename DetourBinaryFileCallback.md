@@ -7,12 +7,14 @@ using the [DetourBinaryEditImports](DetourEnumerateExports) API.
 Definition
 ----------
 
->     BOOL BinaryFileCallback(
->         _In_opt_                  PVOID pContext,
->         _In_                      LPCSTR pszOrigFile,
->         _In_                      LPCSTR pszFile,
->         _Outptr_result_maybenull_ LPCSTR * ppszOutFile
->         );
+```cpp
+BOOL BinaryFileCallback(
+    _In_opt_                  PVOID pContext,
+    _In_                      LPCSTR pszOrigFile,
+    _In_                      LPCSTR pszFile,
+    _Outptr_result_maybenull_ LPCSTR * ppszOutFile
+);
+```
 
 Parameters
 ----------

@@ -6,11 +6,14 @@ Finishes updating a target process from the helper process.
 Definition
 ----------
 
->     VOID CALLBACK DetourFinishHelperProcess(
->         _In_ HWND,
->         _In_ HINSTANCE,
->         _In_ LPSTR,
->         _In_ INT);
+```cpp
+VOID CALLBACK DetourFinishHelperProcess(
+    _In_ HWND,
+    _In_ HINSTANCE,
+    _In_ LPSTR,
+    _In_ INT
+);
+```
 
 Remarks
 -------

@@ -1,14 +1,16 @@
 DetourGetContainingModule
 =========================
 
-Find the PE binary in a process containg a known function.
+Find the PE binary in a process containing a known function.
 
 Definition
 ----------
 
->     HMODULE DetourGetContainingModule(
->         _In_ PVOID vpAddr
->         );
+```cpp
+HMODULE DetourGetContainingModule(
+    _In_ PVOID vpAddr
+);
+```
 
 Parameters
 ----------

@@ -6,7 +6,9 @@ Check if the current process is a helper process or a target process.
 Definition
 ----------
 
->     BOOL DetourIsHelperProcess(VOID);
+```cpp
+BOOL DetourIsHelperProcess(VOID);
+```
 
 Return value
 ------------

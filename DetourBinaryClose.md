@@ -6,9 +6,11 @@ Close a binary opened for editing.
 Definition
 ----------
 
->     BOOL DetourBinaryClose(
->         _In_ PDETOUR_BINARY pBinary
->         );
+```cpp
+BOOL DetourBinaryClose(
+    _In_ PDETOUR_BINARY pBinary
+);
+```
 
 Parameters
 ----------

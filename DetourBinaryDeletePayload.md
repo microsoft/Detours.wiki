@@ -6,10 +6,12 @@ Remove a payload from a binary.
 Definition
 ----------
 
->     BOOL DetourBinaryDeletePayload(
->         _In_ PDETOUR_BINARY pBinary,
->         _In_ REFGUID rguid
->         );
+```cpp
+BOOL DetourBinaryDeletePayload(
+    _In_ PDETOUR_BINARY pBinary,
+    _In_ REFGUID rguid
+);
+```
 
 Parameters
 ----------

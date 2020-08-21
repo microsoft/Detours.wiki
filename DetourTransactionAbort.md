@@ -6,7 +6,9 @@ Abort the current transaction.
 Definition
 ----------
 
->     LONG DetourTransactionAbort(VOID);
+```cpp
+LONG DetourTransactionAbort(VOID);
+```
 
 Return value
 ------------

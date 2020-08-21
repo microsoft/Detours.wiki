@@ -6,9 +6,11 @@ Remove all payloads from a binary.
 Definition
 ----------
 
->     BOOL DetourBinaryPurgePayloads(
->         _In_ PDETOUR_BINARY pBinary
->         );
+```cpp
+BOOL DetourBinaryPurgePayloads(
+    _In_ PDETOUR_BINARY pBinary
+);
+```
 
 Parameters
 ----------

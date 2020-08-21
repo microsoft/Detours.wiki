@@ -6,9 +6,11 @@ Read the contents of a binary into memory for editing.
 Definition
 ----------
 
->     PDETOUR_BINARY DetourBinaryOpen(
->         _In_ HANDLE hFile
->         );
+```cpp
+PDETOUR_BINARY DetourBinaryOpen(
+    _In_ HANDLE hFile
+);
+```
 
 Parameters
 ----------

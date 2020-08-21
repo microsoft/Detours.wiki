@@ -7,12 +7,14 @@ Pointer to function called once for each function enumerated by
 Definition
 ----------
 
->     BOOL ImportFuncCallback(
->         _In_opt_ PVOID pContext,
->         _In_     ULONG nOrdinal,
->         _In_opt_ PCSTR pszName,
->         _In_opt_ PVOID pvFunc
->         );
+```cpp
+BOOL ImportFuncCallback(
+    _In_opt_ PVOID pContext,
+    _In_     ULONG nOrdinal,
+    _In_opt_ PCSTR pszName,
+    _In_opt_ PVOID pvFunc
+);
+```
 
 Parameters
 ----------

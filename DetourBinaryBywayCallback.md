@@ -8,11 +8,13 @@ to insert a new byway while editing an import table using the
 Definition
 ----------
 
->     BOOL BinaryBywayCallback(
->         _In_opt_                  PVOID pContext,
->         _In_opt_                  LPCSTR pszFile,
->         _Outptr_result_maybenull_ LPCSTR * ppszOutFile
->         );
+```cpp
+BOOL BinaryBywayCallback(
+    _In_opt_                  PVOID pContext,
+    _In_opt_                  LPCSTR pszFile,
+    _Outptr_result_maybenull_ LPCSTR * ppszOutFile
+);
+```
 
 Parameters
 ----------

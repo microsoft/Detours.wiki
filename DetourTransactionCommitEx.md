@@ -6,9 +6,11 @@ Commit the current transaction.
 Definition
 ----------
 
->     LONG DetourTransactionCommitEx(
->         _Out_opt_ PVOID ** pppFailedPointer
->         );
+```cpp
+LONG DetourTransactionCommitEx(
+    _Out_opt_ PVOID ** pppFailedPointer
+);
+```
 
 Parameters
 ----------

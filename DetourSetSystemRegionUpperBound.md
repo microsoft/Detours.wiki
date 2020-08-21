@@ -7,9 +7,11 @@ trampolines because it is reserved for system DLLs.
 Definition
 ----------
 
->     PVOID DetourSetSystemRegionUpperBound(
->         _In_ PVOID pSystemRegionUpperBound
->         );
+```cpp
+PVOID DetourSetSystemRegionUpperBound(
+    _In_ PVOID pSystemRegionUpperBound
+);
+```
 
 Return value
 ------------

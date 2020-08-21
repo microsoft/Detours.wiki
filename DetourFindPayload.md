@@ -6,14 +6,16 @@ Return the address of the specified payload within a module.
 Definition
 ----------
 
->     _Writable_bytes_(*pcbData)
->     _Readable_bytes_(*pcbData)
->     _Success_(return != NULL)
->     PVOID DetourFindPayload(
->         _In_opt_ HMODULE hModule,
->         _In_     REFGUID rguid,
->         _Out_    DWORD * pcbData
->         );
+```cpp
+_Writable_bytes_(*pcbData)
+_Readable_bytes_(*pcbData)
+_Success_(return != NULL)
+PVOID DetourFindPayload(
+    _In_opt_ HMODULE hModule,
+    _In_     REFGUID rguid,
+    _Out_    DWORD * pcbData
+);
+```
 
 Parameters
 ----------

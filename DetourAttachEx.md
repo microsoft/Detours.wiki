@@ -7,13 +7,15 @@ about the ultimate target.
 Definition
 ----------
 
->     LONG DetourAttachEx(
->         _Inout_   PVOID * ppPointer,
->         _In_      PVOID pDetour,
->         _Out_opt_ PDETOUR_TRAMPOLINE * ppRealTrampoline
->         _Out_opt_ PVOID * ppRealTarget
->         _Out_opt_ PVOID * ppRealDetour
->         );
+```cpp
+LONG DetourAttachEx(
+    _Inout_   PVOID * ppPointer,
+    _In_      PVOID pDetour,
+    _Out_opt_ PDETOUR_TRAMPOLINE * ppRealTrampoline
+    _Out_opt_ PVOID * ppRealTarget
+    _Out_opt_ PVOID * ppRealDetour
+);
+```
 
 Parameters
 ----------
