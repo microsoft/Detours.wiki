@@ -19,13 +19,13 @@ Parameters
 :   Variable to receive the target pointer passed to the
     [DetourAttach](DetourAttach),
     [DetourAttachEx](DetourAttachEx), or
-    [DetourDetach](DetourAttachEx) call that caused the latest
+    [DetourDetach](DetourDetach) call that caused the latest
     transaction to fail.
 
 Return value
 ------------
 
-Returns NO\_ERROR if successful; otherwise, returns an error code.
+Returns **NO\_ERROR** if successful; otherwise, returns an error code.
 
 Error codes
 -----------
@@ -41,13 +41,14 @@ Error codes
 :   Error code returned by API within
     [DetourAttach](DetourAttach),
     [DetourAttachEx](DetourAttachEx), or
-    [DetourDetach](DetourAttachEx.htl) that caused transaction
+    [DetourDetach](DetourDetach) that caused transaction
     to fail.
 
 Remarks
+-------
 
 `DetourTransactionCommitEx` commits the current transaction created with
-[DetourTransactionBegin](DetourTransactionBegin). Commiting a
+[DetourTransactionBegin](DetourTransactionBegin). Committing a
 transaction make all updates specified in any calls to the
 [DetourAttach](DetourAttach),
 [DetourAttachEx](DetourAttachEx),
@@ -62,4 +63,4 @@ Detours](OverviewUsing) in the [Detours Overview](Home).
 Related Samples
 ---------------
 
-[Traceapi](SampleTraceapi),
+[Traceapi](SampleTraceapi)
