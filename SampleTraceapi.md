@@ -3,7 +3,9 @@ Traceapi
 
 Win32 API tracing sample. Detours and prints tracing statements for 1401
 Win32 API functions. Output from the trace is logged to the
-[syelogd.exe](SampleSyelog) deamon.
+[syelogd.exe](SampleSyelog) daemon.
+
+Source is located in the [/samples/traceapi](https://github.com/microsoft/Detours/tree/master/samples/traceapi) directory.
 
 Uses
 ----
