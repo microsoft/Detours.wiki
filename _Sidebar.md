@@ -9,7 +9,7 @@
 
 ## [API Reference](Reference)
 - [Detouring Target Functions](https://github.com/microsoft/Detours/wiki/Reference#apis-for-detouring-target-functions)
-- [Finding Target Functions](https://github.com/microsoft/Detours/wiki/Reference#apis-for-detouring-target-functions)
+- [Finding Target Functions](https://github.com/microsoft/Detours/wiki/Reference#apis-for-finding-target-functions)
 - [Accessing Loaded Binaries and Payloads](https://github.com/microsoft/Detours/wiki/Reference#apis-for-accessing-loaded-binaries-and-payloads)
 - [Modifying Binaries](https://github.com/microsoft/Detours/wiki/Reference#apis-for-modifying-binaries)
 - [Inserting DLLs and Payloads Into New Processes](https://github.com/microsoft/Detours/wiki/Reference#apis-for-inserting-dlls-and-payloads-into-new-processes)
