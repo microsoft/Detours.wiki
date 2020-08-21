@@ -13,7 +13,7 @@ LONG DetourTransactionCommit(VOID);
 Return value
 ------------
 
-Returns NO\_ERROR if successful; otherwise, returns an error code.
+Returns **NO\_ERROR** if successful; otherwise, returns an error code.
 
 Error codes
 -----------
@@ -29,7 +29,7 @@ Error codes
 :   Error code returned by API within
     [DetourAttach](DetourAttach),
     [DetourAttachEx](DetourAttachEx), or
-    [DetourDetach](DetourAttachEx) that caused transaction
+    [DetourDetach](DetourDetach) that caused transaction
     to fail.
 
 Remarks
