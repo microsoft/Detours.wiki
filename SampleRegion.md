@@ -1,8 +1,10 @@
 Region
 ======
 
-Demostrates how to change the region of memory off limits for
+Demonstrates how to change the region of memory off limits for
 trampolines.
+
+Source is located in the [/samples/region](https://github.com/microsoft/Detours/tree/master/samples/region/) directory.
 
 Uses
 ----
