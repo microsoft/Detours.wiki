@@ -2,7 +2,9 @@ Tracereg
 ========
 
 Traces activity through the registry APIs. Output from the trace is
-logged to the [syelogd.exe](SampleSyelog) deamon.
+logged to the [syelogd.exe](SampleSyelog) daemon.
+
+Source is located in the [/samples/tracereg](https://github.com/microsoft/Detours/tree/master/samples/tracereg/) directory.
 
 Uses
 ----
