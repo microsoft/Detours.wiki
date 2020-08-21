@@ -22,7 +22,7 @@ Return value
 ------------
 
 If successful, returns a pointer to the detours binary object;
-otherwise, returns `NUIL`.
+otherwise, returns `NULL`.
 
 Error codes
 -----------

@@ -35,7 +35,7 @@ create the region from which it allocates trampoline as close as
 possible to the code being detoured. In some circumstances, trampoline
 region can collides with memory that is silently set aside by the OS or
 the application for DLLs that are loaded later. When this happens, the
-application continues to bahave correctly, but the OS can be forced to
+application continues to behave correctly, but the OS can be forced to
 relocate one or more DLLs to another location, which increase the
 virtual memory required for the process.
 

@@ -24,9 +24,8 @@ Parameters
 ----------
 
 *pContext*
-:   Umodified program specific context pointer passed as pContext
-    argument to
-    [DetourBinaryEditImports](DetourBinaryEditImports).
+:   Unmodified program specific context pointer passed as pContext
+    argument to [DetourBinaryEditImports](DetourBinaryEditImports).
 
 *nOrigOrdinal*
 :   Import ordinal listed in original import table.

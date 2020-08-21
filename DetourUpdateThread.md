@@ -36,8 +36,8 @@ Remarks
 current transaction, opened by the
 [DetourTransactionBegin](DetourTransactionBegin) API, commits.
 
-When a detour transaction commmits, Detours insures that all threads
-enlisted in the transcation via the `DetourUpdateThread` API are updated
+When a detour transaction commits, Detours insures that all threads
+enlisted in the transaction via the `DetourUpdateThread` API are updated
 if their instruction pointer lies within the rewritten code in either
 the target function or the trampoline function.
 

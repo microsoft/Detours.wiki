@@ -29,7 +29,7 @@ Remarks
 `DetourBinaryDeletePayload` removes a payload from a binary opened by
 [DetourBinaryOpen](DetourBinaryOpen) .
 
-For more information on binary editing with Detours and paylods, see
+For more information on binary editing with Detours and payloads, see
 [Payloads and DLL Import Editing](OverviewPayloads) in the [Detours
 Overview](Home).
 

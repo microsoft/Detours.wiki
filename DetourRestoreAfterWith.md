@@ -43,7 +43,7 @@ runs. To remove these changes,
 copies relevant reversal data into a payload in the target process using
 the [`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess)
 API. When called in the target process, `DetourRestoreAfterWith`
-searches for the necessary payloaded and restores the contents of the
+searches for the necessary payload and restores the contents of the
 import table.
 
 For correct results, `DetourRestoreAfterWith` should be called in the

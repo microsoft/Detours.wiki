@@ -20,9 +20,8 @@ Parameters
 ----------
 
 *pContext*
-:   Umodified program specific context pointer passed as pContext
-    argument to
-    [DetourBinaryEditImports](DetourBinaryEditImports).
+:   Unmodified program specific context pointer passed as pContext
+    argument to [DetourBinaryEditImports](DetourBinaryEditImports).
 
 *pszOrigFile*
 :   Name of file listed in original import table.

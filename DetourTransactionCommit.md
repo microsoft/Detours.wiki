@@ -36,7 +36,7 @@ Remarks
 -------
 
 `DetourTransactionCommit` commits the current transaction created with
-[DetourTransactionBegin](DetourTransactionBegin). Commiting a
+[DetourTransactionBegin](DetourTransactionBegin). Committing a
 transaction make all updates specified in any calls to the
 [DetourAttach](DetourAttach),
 [DetourAttachEx](DetourAttachEx),
