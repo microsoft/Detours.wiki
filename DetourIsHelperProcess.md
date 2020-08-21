@@ -13,9 +13,9 @@ BOOL DetourIsHelperProcess(VOID);
 Return value
 ------------
 
-Returns true if this process is a helper process.
+Returns `TRUE` if this process is a helper process.
 
-Returns false if this process is a target process.
+Returns `FALSE` if this process is a target process.
 
 Remarks
 -------

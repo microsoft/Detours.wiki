@@ -22,12 +22,11 @@ Parameters
 Remarks
 -------
 
-`DetourBinaryPurgePayloads`Removes all payloads from a binary opened by
+`DetourBinaryPurgePayloads` Removes all payloads from a binary opened by
 [DetourBinaryOpen](DetourBinaryOpen).
 
 For more information on binary editing with Detours, see [Payloads and
-DLL Import Editing](OverviewPayloads) in the [Detours
-Overview](Home).
+DLL Import Editing](OverviewPayloads) in the [Detours Overview](Home).
 
 Return value
 ------------

@@ -21,8 +21,7 @@ Parameters
 
 *pContext*
 :   Umodified program specific context pointer passed as pContext
-    argument to
-    [DetourEnumerateImports](DetourEnumerateImports).
+    argument to [DetourEnumerateImports](DetourEnumerateImports).
 
 *nOrdinal*
 :   Ordinal of imported function. 0 if the import is by name.

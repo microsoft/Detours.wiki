@@ -16,8 +16,7 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to the binary opened by
-    [DetourBinaryOpen](DetourBinaryOpen), .
+:   Pointer to the binary opened by [DetourBinaryOpen](DetourBinaryOpen).
 
 Return value
 ------------
@@ -37,5 +36,6 @@ Overview](Home).
 Related Samples
 ---------------
 
-[Dumpi](SampleDumpi), [Impmunge](SampleImpmunge),
+[Dumpi](SampleDumpi),
+[Impmunge](SampleImpmunge),
 [Setdll](SampleSetdll).

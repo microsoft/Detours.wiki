@@ -23,7 +23,7 @@ Parameters
 
 *pBinary*
 :   Pointer to the binary opened by
-    [DetourBinaryOpen](DetourBinaryOpen) .
+    [DetourBinaryOpen](DetourBinaryOpen).
 
 *pGuid*
 :   Pointer to the variable to receive the GUID of the next payload.

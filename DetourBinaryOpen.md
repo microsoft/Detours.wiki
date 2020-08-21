@@ -41,11 +41,11 @@ Remarks
 memory for editing.
 
 For more information on binary editing with Detours, see [Payloads and
-DLL Import Editing](OverviewPayloads) in the [Detours
-Overview](Home).
+DLL Import Editing](OverviewPayloads) in the [Detours Overview](Home).
 
 Related Samples
 ---------------
 
-[Dumpi](SampleDumpi), [Impmunge](SampleImpmunge),
+[Dumpi](SampleDumpi),
+[Impmunge](SampleImpmunge),
 [Setdll](SampleSetdll).

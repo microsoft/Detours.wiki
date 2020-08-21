@@ -2,9 +2,8 @@ DetourRestoreAfterWith
 ======================
 
 Restore the contents in memory import table after a process was started
-with
-[DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx) or
-[DetourCreateProcessWithDlls](DetourCreateProcessWithDlls). .
+with [DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx) or
+[DetourCreateProcessWithDlls](DetourCreateProcessWithDlls).
 
 Definition
 ----------
@@ -16,8 +15,7 @@ BOOL DetourRestoreAfterWith(VOID);
 Return value
 ------------
 
-Returns true if the necessary payload was found and the restore
-succeeded.
+Returns true if the necessary payload was found and the restore succeeded.
 
 Error codes
 -----------
@@ -33,8 +31,7 @@ may be retrieved after the function has returned by calling
 Remarks
 -------
 
-The
-[`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx)
+The [`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx)
 API modifies the in-memory import table of the target PE binary program
 in the new process it creates. For correct application compatibility, the
 changes to the import table should be removed before the application

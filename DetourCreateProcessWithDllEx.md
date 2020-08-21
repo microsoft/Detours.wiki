@@ -4,8 +4,7 @@ DetourCreateProcessWithDllEx
 Create a new process and load a DLL into it. Chooses the appropriate
 32-bit or 64-bit DLL based on the target process.
 
-Replaces
-[DetourCreateProcessWithDll](DetourCreateProcessWithDll).
+Replaces [DetourCreateProcessWithDll](DetourCreateProcessWithDll).
 
 Definition
 ----------
@@ -76,8 +75,7 @@ Parameters
 Return value
 ------------
 
-Returns `TRUE` if the new process was created; otherwise returns
-`FALSE`.
+Returns `TRUE` if the new process was created; otherwise returns `FALSE`.
 
 Error codes
 -----------

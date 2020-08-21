@@ -1,7 +1,7 @@
 DetourGetEntryPoint
 ===================
 
-Return the entry point for a module..
+Return the entry point for a module.
 
 Definition
 ----------
