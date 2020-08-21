@@ -4,7 +4,7 @@ Traceapi
 Demonstration of using helper processes to hook both 32-bit and 64-bit
 target processes.
 
-Source is located in the [/samples/traceapi](https://github.com/microsoft/Detours/tree/master/samples/traceapi/) directory.
+Source is located in the [/samples/tryman](https://github.com/microsoft/Detours/tree/master/samples/tryman/) directory.
 
 Uses
 ----
