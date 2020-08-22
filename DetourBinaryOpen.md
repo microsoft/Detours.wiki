@@ -29,7 +29,7 @@ Error codes
 
 The function sets the following error code, if appropriate. The error
 code may be retrieved after the function has returned by calling
-`GetLastError`.
+[`GetLastError`](https://docs.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror).
 
 **ERROR\_OUT\_OF\_MEMORY**
 :   Not enough memory to complete the operation.
