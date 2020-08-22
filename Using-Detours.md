@@ -119,7 +119,7 @@ export the
 export Ordinal 1, which will be called by `rundll32.exe` to perform the
 helper tasks.
 
-NOTE: Microsoft in no way warrants or supports any Microsoft or
+**NOTE:** Microsoft in no way warrants or supports any Microsoft or
 third-party code that has been altered either with a detour or with any
 other mechanism.
 
