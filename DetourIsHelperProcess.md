@@ -41,7 +41,7 @@ Processes](OverviewHelpers).
 Related Samples
 ---------------
 
-[Simple](SampleFindFunc), [Simple](SampleSimple),
+[FindFunc](SampleFindFunc), [Simple](SampleSimple),
 [Slept](SampleSlept), [Traceapi](SampleTraceapi),
 [Tracebld](SampleTracebld), [Tracelnk](SampleTracelnk),
 [Tracemem](SampleTracemem), [Tracereg](SampleTracereg),
