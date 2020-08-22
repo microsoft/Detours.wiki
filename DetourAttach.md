@@ -25,7 +25,7 @@ Parameters
 Return value
 ------------
 
-Returns NO\_ERROR if successful; otherwise, returns an error code.
+Returns **NO\_ERROR** if successful; otherwise, returns an error code.
 
 Error codes
 -----------
