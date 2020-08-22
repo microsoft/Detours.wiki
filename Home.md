@@ -37,8 +37,8 @@ This technical overview of Detours is divided into four sections:
 -   [Payloads and DLL Import Editing](OverviewPayloads)
 -   [Detouring 32-bit and 64-bit Processes](OverviewHelpers)
 
-Developers new to Detours will find the it very useful to read all four
-technical overview sections and the [Simple](SampleSimple) sample.
+Developers new to Detours will find it very useful to read all four
+technical overview sections and the [Simple](SampleSimple) sample program.
 
 This documentation also contains the following information:
 
