@@ -16,7 +16,7 @@ return control to the *source* function or it can call the trampoline
 function, which invokes the target function without interception. When
 the target function completes, it returns control to the detour
 function. The detour function performs appropriate *postprocessing* and
-returns control to the source function. Figure 1 shows the logical flow
+returns control to the source function. **Figure 1** shows the logical flow
 of control for function invocation with and without interception.
 
 ------------------------------------------------------------------------
@@ -51,7 +51,7 @@ returned to point to the original target function.
 
 ------------------------------------------------------------------------
 
-Figure 2 shows the insertion of a detour. To detour a target function,
+**Figure 2** shows the insertion of a detour. To detour a target function,
 Detours first allocates memory for the dynamic trampoline function (if
 no static trampoline is provided) and then enables write access to both
 the target and the trampoline. Starting with the first instruction,
@@ -67,4 +67,4 @@ unconditional jump instruction to the detour function as the first
 instruction of the target function. To finish, Detours restores the
 original page permissions on both the target and trampoline functions
 and flushes the CPU instruction cache with a call to the
-`FlushInstructionCache` API.
+[`FlushInstructionCache`](https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-flushinstructioncache) API.
