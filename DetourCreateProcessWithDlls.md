@@ -94,7 +94,7 @@ Remarks
 `DetourCreateProcessWithDlls` creates a new process with the specified
 DLL inserted into it.
 
-The process is created in a suspended state with the CREATE\_SUSPENDED
+The process is created in a suspended state with the [`CREATE_SUSPENDED`](https://docs.microsoft.com/en-us/windows/win32/procthread/process-creation-flags)
 flag to CreateProcess. Detours then modifies the image of the
 application binary in the new process to include the specified DLL as
 its first import. Execution in the process is then resumed. When
