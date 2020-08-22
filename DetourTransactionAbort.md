@@ -13,7 +13,7 @@ LONG DetourTransactionAbort(VOID);
 Return value
 ------------
 
-Returns NO\_ERROR if the pending transaction was completely aborted;
+Returns **NO\_ERROR** if the pending transaction was completely aborted;
 otherwise, returns an error code.
 
 Error codes
@@ -37,3 +37,8 @@ transaction.
 For more information on using Detours to intercept function calls, see
 [Interception of Binary Functions](OverviewInterception) or [Using
 Detours](OverviewUsing) in the [Detours Overview](Home).
+
+Related Samples
+---------------
+
+[dynamic_alloc](SampleDynamicAlloc).
