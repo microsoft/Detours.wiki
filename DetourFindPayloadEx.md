@@ -28,23 +28,24 @@ Parameters
 Return value
 ------------
 
-Pointer to the specified payload or NULL if the payload doesn't exist.
+Pointer to the specified payload or `NULL` if the payload doesn't exist.
 
 Error codes
 -----------
 
 The function sets one of the following error codes if it was unable to
 search the module for the target payload. The error code may be retrieved
-after the function has returned by calling `GetLastError`.
+after the function has returned by calling
+[`GetLastError`](https://docs.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror).
 
 **ERROR\_BAD\_EXE\_FORMAT**
 :   The MZ header of specified module is invalid.
 
 **ERROR\_EXE\_MARKED\_INVALID**
-:   The NT COFF header of the specified module is invalid.
+:   The [NT COFF header](https://docs.microsoft.com/en-us/windows/win32/debug/pe-format#coff-file-header-object-and-image) of the specified module is invalid.
 
 **ERROR\_INVALID\_EXE\_SIGNATURE**
-:   The NT COFF header of the specified module has an invalid signature.
+:   The [NT COFF header](https://docs.microsoft.com/en-us/windows/win32/debug/pe-format#coff-file-header-object-and-image) of the specified module has an invalid signature.
 
 **ERROR\_MOD\_NOT\_FOUND**
 :   All modules in the process were enumerated, and non matching payload was found.
