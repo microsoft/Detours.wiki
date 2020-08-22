@@ -24,7 +24,7 @@ Error codes
 The function sets one of the following error codes if it was unable to
 find the necessary payload or restore the import table. The error code
 may be retrieved after the function has returned by calling
-`GetLastError`.
+[`GetLastError`](https://docs.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror).
 
 **ERROR\_MOD\_NOT\_FOUND**
 :   Could not find the necessary payload.
@@ -45,13 +45,13 @@ searches for the necessary payload and restores the contents of the
 import table.
 
 For correct results, `DetourRestoreAfterWith` should be called in the
-PROCESS\_ATTACH portion of the DllMain function of the DLL loaded into
-the target process.
+[`PROCESS_ATTACH`](https://docs.microsoft.com/en-us/windows/win32/dlls/dllmain#parameters)
+portion of the DllMain function of the DLL loaded into the target process.
 
 Related Samples
 ---------------
 
-[Simple](SampleFindFunc), [Simple](SampleSimple),
+[FindFunc](SampleFindFunc), [Simple](SampleSimple),
 [Slept](SampleSlept), [Traceapi](SampleTraceapi),
 [Tracebld](SampleTracebld), [Tracelnk](SampleTracelnk),
 [Tracemem](SampleTracemem), [Tracereg](SampleTracereg),
