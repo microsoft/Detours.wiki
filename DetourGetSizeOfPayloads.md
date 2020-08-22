@@ -29,7 +29,7 @@ Error codes
 
 The function sets one of the following error codes, as appropriate. The
 error code may be retrieved after the function has returned by calling
-`GetLastError`.
+[`GetLastError`](https://docs.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror).
 
 **ERROR\_INVALID\_HANDLE**
 :   The module handle was invalid.
@@ -37,4 +37,4 @@ error code may be retrieved after the function has returned by calling
 Related Samples
 ---------------
 
-[Einst](SampleEinst).
+[Tryman](SampleTryman)
