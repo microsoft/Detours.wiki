@@ -20,7 +20,7 @@ Parameters
 ----------
 
 *rguid*
-:   GUID of the specified payload.
+:   `GUID` of the specified payload.
 
 *pcbData*
 :   Variable to receive the size in bytes of the specified payload.
@@ -52,14 +52,14 @@ after the function has returned by calling
 
 Remarks
 -------
-Where [DetourFindPayload](DetourFindPayLoad) takes a module to search for the payload
+Where [`DetourFindPayload`](DetourFindPayLoad) takes a module to search for the payload
 in, `DetourFindPayLoadEx` instead enumerates over ever module in the process,
 searching for the specified payload.
 
 `DetourFindPayloadEx` returns the address of the specified payload within
 a module. Payloads can either be created at compile link time, see the
 [Einst](SampleEinst), or can be inserted it an existing binary using
-the [DetourBinarySetPayload](DetourBinarySetPayload) API.
+the [`DetourBinarySetPayload`](DetourBinarySetPayload) API.
 
 For more information on binary editing with Detours and payloads, see
 [Payloads and DLL Import Editing](OverviewPayloads) in the [Detours

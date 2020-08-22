@@ -9,9 +9,9 @@ Source is located in the [/samples/tracelnk](https://github.com/microsoft/Detour
 Uses
 ----
 
-[DetourAttach](DetourAttach),
-[DetourDetach](DetourDetach),
-[DetourEnumerateModules](DetourEnumerateModules),
-[DetourTransactionBegin](DetourTransactionBegin),
-[DetourTransactionCommit](DetourTransactionCommit),
-[DetourUpdateThread](DetourUpdateThread).
+[`DetourAttach`](DetourAttach),
+[`DetourDetach`](DetourDetach),
+[`DetourEnumerateModules`](DetourEnumerateModules),
+[`DetourTransactionBegin`](DetourTransactionBegin),
+[`DetourTransactionCommit`](DetourTransactionCommit),
+[`DetourUpdateThread`](DetourUpdateThread).

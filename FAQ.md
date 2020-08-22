@@ -33,7 +33,7 @@ Compiling with Detours Code
 
 ### *How do I do thing *X* with Detours?*
 
-Look in the Detours [Samples](Detours_samples). The Detours Samples
+Look in the Detours [Samples](Samples). The Detours Samples
 are quite extensive. It is likely that anything you want to accomplish
 with Detours is covered in one of the included samples.
 
@@ -93,17 +93,19 @@ For example, you can use the command line:
 
 `windbg -o withdll.exe -d:mydll.dll myexe.exe`
 
-It is also possible to debug child process startup in Visual Studio by using the [Microsoft Child Process Debugging Power Tool](https://marketplace.visualstudio.com/items?itemName=vsdbgplat.MicrosoftChildProcessDebuggingPowerTool) extension.
-Once installed you'll need to enable child process debugging using the extension, detailed instructions on how to achieve
-this can be found in the [blog post](https://devblogs.microsoft.com/devops/introducing-the-child-process-debugging-power-tool/)
+It is also possible to debug child process startup in Visual Studio by using the
+[Microsoft Child Process Debugging Power Tool](https://marketplace.visualstudio.com/items?itemName=vsdbgplat.MicrosoftChildProcessDebuggingPowerTool)
+extension. Once installed you'll need to enable child process debugging using
+the extension, detailed instructions on how to achieve this can be found in the
+[blog post](https://devblogs.microsoft.com/devops/introducing-the-child-process-debugging-power-tool/)
 announcing the extension.
 
 ### *Why does my code act differently under a debugger?*
 
 Debuggers insert breakpoints by replacing function code with break
 instructions. For example, on the X86 and X64 processors, the debugger
-will write a 0xCC (int 3) for a breakpoint. If the breakpoint is written
-before a detour is applied, the Detour library will see the 0xCC instead
+will write a `0xCC` (int 3) for a breakpoint. If the breakpoint is written
+before a detour is applied, the Detour library will see the `0xCC` instead
 of the real instructions.
 
 The best way to work around this issue is to ensure that no debugger
@@ -135,5 +137,5 @@ line. Within the body of your message, please include the first line
 from the README.TXT file which contains the full description of the
 version Detours you are using including the Build number.
 
-The detours@microsoft.com email address is for bug reports only, it is
+The `detours@microsoft.com` email address is for bug reports only, it is
 not a product support line.

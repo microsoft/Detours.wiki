@@ -8,7 +8,7 @@ Source is located in the [/samples/member](https://github.com/microsoft/Detours/
 Uses
 ----
 
-[DetourAttach](DetourAttach),
-[DetourTransactionBegin](DetourTransactionBegin),
-[DetourTransactionCommit](DetourTransactionCommit),
-[DetourUpdateThread](DetourUpdateThread).
+[`DetourAttach`](DetourAttach),
+[`DetourTransactionBegin`](DetourTransactionBegin),
+[`DetourTransactionCommit`](DetourTransactionCommit),
+[`DetourUpdateThread`](DetourUpdateThread).

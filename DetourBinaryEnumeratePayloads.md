@@ -22,15 +22,13 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to the binary opened by
-    [DetourBinaryOpen](DetourBinaryOpen).
+:   Pointer to the binary opened by [`DetourBinaryOpen`](DetourBinaryOpen).
 
 *pGuid*
-:   Pointer to the variable to receive the GUID of the next payload.
+:   Pointer to the variable to receive the `GUID` of the next payload.
 
 *pcbData*
-:   Poiunter to the Variable to receive the size in bytes of the
-    next payload.
+:   Pointer to the Variable to receive the size in bytes of the next payload.
 
 *pnIterator*
 :   Enumeration variable. Should be set to zero to start enumeration.
@@ -41,7 +39,7 @@ Remarks
 -------
 
 `DetourBinaryEnumeratePayloads` enumerates all of the payloads in a
-binary opened by [DetourBinaryOpen](DetourBinaryOpen) .
+binary opened by [`DetourBinaryOpen`](DetourBinaryOpen).
 
 For more information on binary editing with Detours and payloads, see
 [Payloads and DLL Import Editing](OverviewPayloads) in the [Detours

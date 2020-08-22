@@ -16,7 +16,9 @@ Parameters
 ----------
 
 *hModule*
-:   The handle of the module to which the entry point is desired. If this parameter is `NULL`, `DetourGetEntryPoint` returns the entry point of the module used to create the calling process (`.EXE`).
+:   The handle of the module to which the entry point is desired.
+    If this parameter is `NULL`, `DetourGetEntryPoint` returns the
+    entry point of the module used to create the calling process (`.EXE`).
 
 Return value
 ------------

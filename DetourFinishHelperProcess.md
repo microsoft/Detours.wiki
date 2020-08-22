@@ -29,15 +29,14 @@ export function.
 
 Within its `DllMain` function, a user-supplied DLL can determine if the
 process is a helper process or a target process by calling the
-[DetourIsHelperProcess](DetourIsHelperProcess) API.
+[`DetourIsHelperProcess`](DetourIsHelperProcess) API.
 
-For more information, see [Detouring 32-bit and 64-bit
-Processes](OverviewHelpers).
+For more information, see [Detouring 32-bit and 64-bit Processes](OverviewHelpers).
 
 Related Samples
 ---------------
 
-[Simple](SampleFindFunc), [Simple](SampleSimple),
+[FindFunc](SampleFindFunc), [Simple](SampleSimple),
 [Slept](SampleSlept), [Traceapi](SampleTraceapi),
 [Tracebld](SampleTracebld), [Tracelnk](SampleTracelnk),
 [Tracemem](SampleTracemem), [Tracereg](SampleTracereg),

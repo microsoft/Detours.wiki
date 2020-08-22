@@ -2,8 +2,8 @@ DetourRestoreAfterWith
 ======================
 
 Restore the contents in memory import table after a process was started
-with [DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx) or
-[DetourCreateProcessWithDlls](DetourCreateProcessWithDlls).
+with [`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx) or
+[`DetourCreateProcessWithDlls`](DetourCreateProcessWithDlls).
 
 Definition
 ----------

@@ -22,7 +22,7 @@ Parameters
 :   Process into which payload should be copied.
 
 *rguid*
-:   GUID of the specified payload.
+:   `GUID` of the specified payload.
 
 *pvData*
 :   Pointer to payload data.
@@ -54,12 +54,11 @@ target memory. In the artificial module, `DetourCopyPayloadToProcess`
 creates a `.detours` section with the specified payload data.
 
 Code in the target process can find the payload by enumerating through
-all modules using the
-[DetourEnumerateModules](DetourEnumerateModules) API and
-querying each module for the payload using the
-[DetourFindPayload](DetourFindPayload) API.
+all modules using the [`DetourEnumerateModules`](DetourEnumerateModules) API
+and querying each module for the payload using the
+[`DetourFindPayload`](DetourFindPayload) API.
 
 Related Samples
 ---------------
 
-[Tracebld](SampleTracebld), [WithDll](Sam_WithDll).
+[Tracebld](SampleTracebld), [WithDll](SampleWithdll).

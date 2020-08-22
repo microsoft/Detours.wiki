@@ -9,8 +9,8 @@ Source is located in the [/samples/excep](https://github.com/microsoft/Detours/t
 Uses
 ----
 
-[DetourAttach](DetourAttach),
-[DetourFindFunction](DetourFindFunction),
-[DetourTransactionBegin](DetourTransactionBegin),
-[DetourTransactionCommit](DetourTransactionCommit),
-[DetourUpdateThread](DetourUpdateThread).
+[`DetourAttach`](DetourAttach),
+[`DetourFindFunction`](DetourFindFunction),
+[`DetourTransactionBegin`](DetourTransactionBegin),
+[`DetourTransactionCommit`](DetourTransactionCommit),
+[`DetourUpdateThread`](DetourUpdateThread).

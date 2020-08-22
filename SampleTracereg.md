@@ -9,10 +9,10 @@ Source is located in the [/samples/tracereg](https://github.com/microsoft/Detour
 Uses
 ----
 
-[DetourAttach](DetourAttach),
-[DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx),
-[DetourDetach](DetourDetach),
-[DetourEnumerateModules](DetourEnumerateModules),
-[DetourTransactionBegin](DetourTransactionBegin),
-[DetourTransactionCommit](DetourTransactionCommit),
-[DetourUpdateThread](DetourUpdateThread).
+[`DetourAttach`](DetourAttach),
+[`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx),
+[`DetourDetach`](DetourDetach),
+[`DetourEnumerateModules`](DetourEnumerateModules),
+[`DetourTransactionBegin`](DetourTransactionBegin),
+[`DetourTransactionCommit`](DetourTransactionCommit),
+[`DetourUpdateThread`](DetourUpdateThread).

@@ -1,7 +1,7 @@
 DetourTransactionAbort
 ======================
 
-Abort the current transaction.
+Abort the current transaction for attaching or detaching detours.
 
 Definition
 ----------
@@ -26,12 +26,12 @@ Remarks
 -------
 
 `DetourTransactionAbort` aborts the current transaction created with
-[DetourTransactionBegin](DetourTransactionBegin). Aborting a
+[`DetourTransactionBegin`](DetourTransactionBegin). Aborting a
 transaction reverse the effects of any calls to the
-[DetourAttach](DetourAttach),
-[DetourAttachEx](DetourAttachEx),
-[DetourDetach](DetourDetach), or
-[DetourUpdateThread](DetourUpdateThread) APIs made within the
+[`DetourAttach`](DetourAttach),
+[`DetourAttachEx`](DetourAttachEx),
+[`DetourDetach`](DetourDetach), or
+[`DetourUpdateThread`](DetourUpdateThread) APIs made within the
 transaction.
 
 For more information on using Detours to intercept function calls, see

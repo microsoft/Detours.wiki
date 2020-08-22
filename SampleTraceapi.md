@@ -10,14 +10,14 @@ Source is located in the [/samples/traceapi](https://github.com/microsoft/Detour
 Uses
 ----
 
-[DetourAttach](DetourAttach),
-[DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx),
-[DetourDetach](DetourDetach),
-[DetourFinishHelperProcess](DetourFinishHelperProcess),
-[DetourIsHelperProcess](DetourIsHelperProcess),
-[DetourRestoreAfterWith](DetourRestoreAfterWith),
-[DetourSetIgnoreTooSmall](DetourSetIgnoreTooSmall),
-[DetourTransactionBegin](DetourTransactionBegin),
-[DetourTransactionCommit](DetourTransactionCommit),
-[DetourTransactionCommitEx](DetourTransactionCommitEx),
-[DetourUpdateThread](DetourUpdateThread).
+[`DetourAttach`](DetourAttach),
+[`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx),
+[`DetourDetach`](DetourDetach),
+[`DetourFinishHelperProcess`](DetourFinishHelperProcess),
+[`DetourIsHelperProcess`](DetourIsHelperProcess),
+[`DetourRestoreAfterWith`](DetourRestoreAfterWith),
+[`DetourSetIgnoreTooSmall`](DetourSetIgnoreTooSmall),
+[`DetourTransactionBegin`](DetourTransactionBegin),
+[`DetourTransactionCommit`](DetourTransactionCommit),
+[`DetourTransactionCommitEx`](DetourTransactionCommitEx),
+[`DetourUpdateThread`](DetourUpdateThread).

@@ -2,7 +2,7 @@ PF\_DETOUR\_BINARY\_FILE\_CALLBACK
 ==================================
 
 Pointer to function called once for file while editing an import table
-using the [DetourBinaryEditImports](DetourEnumerateExports) API.
+using the [`DetourBinaryEditImports`](DetourBinaryEditImports) API.
 
 Definition
 ----------
@@ -20,8 +20,8 @@ Parameters
 ----------
 
 *pContext*
-:   Unmodified program specific context pointer passed as pContext
-    argument to [DetourBinaryEditImports](DetourBinaryEditImports).
+:   Unmodified program specific context pointer passed as `pContext`
+    argument to [`DetourBinaryEditImports`](DetourBinaryEditImports).
 
 *pszOrigFile*
 :   Name of file listed in original import table.

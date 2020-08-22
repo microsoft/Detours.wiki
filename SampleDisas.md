@@ -8,7 +8,7 @@ Source is located in the [/samples/disas](https://github.com/microsoft/Detours/t
 Uses
 ----
 
-[DetourEnumerateExports](DetourEnumerateExports),
-[DetourEnumerateModules](DetourEnumerateModules),
-[DetourGetEntryPoint](DetourGetEntryPoint),
-[DetourGetModuleSize](DetourGetModuleSize).
+[`DetourEnumerateExports`](DetourEnumerateExports),
+[`DetourEnumerateModules`](DetourEnumerateModules),
+[`DetourGetEntryPoint`](DetourGetEntryPoint),
+[`DetourGetModuleSize`](DetourGetModuleSize).

@@ -8,5 +8,5 @@ Source is located in the [/samples/einst](https://github.com/microsoft/Detours/t
 Uses
 ----
 
-[DetourEnumerateModules](DetourEnumerateModules),
-[DetourFindPayload](DetourFindPayload).
+[`DetourEnumerateModules`](DetourEnumerateModules),
+[`DetourFindPayload`](DetourFindPayload).

@@ -67,20 +67,20 @@ BOOL WINAPI DllMain(HINSTANCE hinst, DWORD dwReason, LPVOID reserved)
 ------------------------------------------------------------------------
 
 Interception of the target function is enabled by invoking the
-[DetourAttach](DetourAttach) API within a detour transaction. A
+[`DetourAttach`](DetourAttach) API within a detour transaction. A
 detour transaction is marked by calls to the
-[DetourTransactionBegin](DetourTransactionBegin) API and the
-[DetourTransactionCommit](DetourTransactionCommit) API. The
-[DetourAttach](DetourAttach) API takes two arguments: the
+[`DetourTransactionBegin`](DetourTransactionBegin) API and the
+[`DetourTransactionCommit`](DetourTransactionCommit) API. The
+[`DetourAttach`](DetourAttach) API takes two arguments: the
 address of the target pointer and the pointer to the detour function.
 The target function is not given as an argument because it must already
 be stored in the target pointer.
 
-The [DetourUpdateThread](DetourUpdateThread) API enlists threads
+The [`DetourUpdateThread`](DetourUpdateThread) API enlists threads
 in the transaction so that their instruction pointers are appropriately
 updated when the transaction commits.
 
-The [DetourAttach](DetourAttach) API allocates and prepares a
+The [`DetourAttach`](DetourAttach) API allocates and prepares a
 trampoline for calling the target function. When the detour transaction
 commits, the target function and trampoline are rewritten and the target
 pointer is updated to point to the trampoline function.
@@ -93,10 +93,9 @@ target function becomes simply a subroutine callable by the detour
 function.
 
 Interception of a target function is removed by calling the
-[DetourDetach](DetourDetach) API within a detour transaction.
-Like the [DetourAttach](DetourAttach) API, the
-[DetourDetach](DetourDetach) API takes two arguments: the
-address of the target pointer and the pointer to the detour function.
+[`DetourDetach`](DetourDetach) API within a detour transaction.
+Like the [`DetourAttach`](DetourAttach) API, the `DetourDetach` API takes two
+arguments: the address of the target pointer and the pointer to the detour function.
 When the detour transaction commits, the target function is rewritten
 and restored to its original code, the trampoline function is deleted,
 and the target pointer is restored to point to the original target
@@ -106,24 +105,21 @@ In cases where detour functions need to inserted into an existing
 application without source code access, the detour functions should be
 packaged in a DLL. The DLL can be loaded into a new process at creation
 time using the
-[DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx) or
-[DetourCreateProcessWithDlls](DetourCreateProcessWithDllEx)
+[`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx) or
+[`DetourCreateProcessWithDlls`](DetourCreateProcessWithDlls)
 APIs. If a DLL is inserted using `DetourCreateProcessWithDllEx` or
 `DetourCreateProcessWithDlls`, the DllMain function must call the
-[DetourRestoreAfterWith](DetourRestoreAfterWith) API. If the DLL
+[`DetourRestoreAfterWith`](DetourRestoreAfterWith) API. If the DLL
 may be used in mixed 32-bit and 64-bit environments, then the DllMain
-function must call the
-[DetourIsHelperProcess](DetourIsHelperProcess) API. The DLL must
-export the
-[DetourFinishHelperProcess](DetourFinishHelperProcess) API as
-export Ordinal 1, which will be called by `rundll32.exe` to perform the
+function must call the [`DetourIsHelperProcess`](DetourIsHelperProcess) API.
+The DLL must export the [`DetourFinishHelperProcess`](DetourFinishHelperProcess)
+API as export Ordinal 1, which will be called by `rundll32.exe` to perform the
 helper tasks.
 
 **NOTE:** Microsoft in no way warrants or supports any Microsoft or
 third-party code that has been altered either with a detour or with any
 other mechanism.
 
-The [withdll.exe](SampleWithdll) program include in the Detours
-package uses the
-[DetourCreateProcessWithDlls](DetourCreateProcessWithDlls) API
-to start a new process with a named DLL.
+The [`withdll.exe`](SampleWithdll) program include in the Detours
+package uses the [`DetourCreateProcessWithDlls`](DetourCreateProcessWithDlls)
+API to start a new process with a named DLL.

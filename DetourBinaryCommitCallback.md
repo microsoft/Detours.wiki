@@ -2,7 +2,7 @@ PF\_DETOUR\_BINARY\_COMMIT\_CALLBACK
 ====================================
 
 Pointer to function called at the end of editing an import table using
-the [DetourBinaryEditImports](DetourEnumerateExports) API.
+the [`DetourBinaryEditImports`](DetourBinaryEditImports) API.
 
 Definition
 ----------
@@ -17,8 +17,8 @@ Parameters
 ----------
 
 *pContext*
-:   Unmodified program specific context pointer passed as pContext
-    argument to [DetourBinaryEditImports](DetourBinaryEditImports).
+:   Unmodified program specific context pointer passed as `pContext`
+    argument to [`DetourBinaryEditImports`](DetourBinaryEditImports).
 
 Return value
 ------------

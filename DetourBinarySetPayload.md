@@ -19,11 +19,10 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to the binary opened by
-    [DetourBinaryOpen](DetourBinaryOpen)
+:   Pointer to the binary opened by [`DetourBinaryOpen`](DetourBinaryOpen)
 
 *rguid*
-:   GUID of the payload to be added to binary.
+:   `GUID` of the payload to be added to binary.
 
 *pData*
 :   Pointer to payload data.
@@ -35,8 +34,8 @@ Remarks
 -------
 
 `DetourBinarySetPayload` attaches a payload to a binary opened by
-[DetourBinaryOpen](DetourBinaryOpen). The payload can be located
-at runtime using the [DetourFindPayload](DetourFindPayload) API.
+[`DetourBinaryOpen`](DetourBinaryOpen). The payload can be located
+at runtime using the [`DetourFindPayload`](DetourFindPayload) API.
 
 For more information on binary editing with Detours, see [Payloads and
 DLL Import Editing](OverviewPayloads) in the [Detours

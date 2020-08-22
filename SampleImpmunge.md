@@ -8,7 +8,7 @@ Source is located in the [/samples/impmunge](https://github.com/microsoft/Detour
 Uses
 ----
 
-[DetourBinaryClose](DetourBinaryClose),
-[DetourBinaryEditImports](DetourBinaryEditImports),
-[DetourBinaryOpen](DetourBinaryOpen),
-[DetourBinaryWrite](DetourBinaryWrite).
+[`DetourBinaryClose`](DetourBinaryClose),
+[`DetourBinaryEditImports`](DetourBinaryEditImports),
+[`DetourBinaryOpen`](DetourBinaryOpen),
+[`DetourBinaryWrite`](DetourBinaryWrite).

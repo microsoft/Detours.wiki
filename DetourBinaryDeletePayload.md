@@ -17,17 +17,16 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to the binary opened by
-    [DetourBinaryOpen](DetourBinaryOpen), .
+:   Pointer to the binary opened by [`DetourBinaryOpen`](DetourBinaryOpen).
 
 *rguid*
-:   GUID of payload to remove.
+:   `GUID` of payload to remove.
 
 Remarks
 -------
 
 `DetourBinaryDeletePayload` removes a payload from a binary opened by
-[DetourBinaryOpen](DetourBinaryOpen) .
+[`DetourBinaryOpen`](DetourBinaryOpen).
 
 For more information on binary editing with Detours and payloads, see
 [Payloads and DLL Import Editing](OverviewPayloads) in the [Detours

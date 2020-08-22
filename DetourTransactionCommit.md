@@ -1,7 +1,8 @@
 DetourTransactionCommit
 =======================
 
-Commit the current transaction.
+Commit the current transaction for attaching or detaching detours.
+
 
 Definition
 ----------
@@ -27,21 +28,21 @@ Error codes
 
 **Other**
 :   Error code returned by API within
-    [DetourAttach](DetourAttach),
-    [DetourAttachEx](DetourAttachEx), or
-    [DetourDetach](DetourDetach) that caused transaction
+    [`DetourAttach`](DetourAttach),
+    [`DetourAttachEx`](DetourAttachEx), or
+    [`DetourDetach`](DetourDetach) that caused transaction
     to fail.
 
 Remarks
 -------
 
 `DetourTransactionCommit` commits the current transaction created with
-[DetourTransactionBegin](DetourTransactionBegin). Committing a
+[`DetourTransactionBegin`](DetourTransactionBegin). Committing a
 transaction make all updates specified in any calls to the
-[DetourAttach](DetourAttach),
-[DetourAttachEx](DetourAttachEx),
-[DetourDetach](DetourDetach), or
-[DetourUpdateThread](DetourUpdateThread) APIs within the
+[`DetourAttach`](DetourAttach),
+[`DetourAttachEx`](DetourAttachEx),
+[`DetourDetach`](DetourDetach), or
+[`DetourUpdateThread`](DetourUpdateThread) APIs within the
 transaction.
 
 For more information on using Detours to intercept function calls, see

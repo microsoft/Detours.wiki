@@ -21,11 +21,10 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to the binary opened by
-    [DetourBinaryOpen](DetourBinaryOpen) .
+:   Pointer to the binary opened by [`DetourBinaryOpen`](DetourBinaryOpen) .
 
 *rguid*
-:   GUID of the specified payload.
+:   `GUID` of the specified payload.
 
 *pcbData*
 :   Pointer to the variable that receives the size of the specified
@@ -35,7 +34,7 @@ Remarks
 -------
 
 `DetourBinaryFindPayload`Finds a specific payload within a binary opened
-by [DetourBinaryOpen](DetourBinaryOpen).
+by [`DetourBinaryOpen`](DetourBinaryOpen).
 
 For more information on binary editing with Detours and payloads, see
 [Payloads and DLL Import Editing](OverviewPayloads) in the [Detours

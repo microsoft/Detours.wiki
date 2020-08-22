@@ -20,7 +20,7 @@ Parameters
 :   Pointer to the function.
 
 *ppGlobals*
-:   Variable to receive the address of the function's globals data.
+:   Variable to optionally receive the address of the function's globals data.
 
 Return value
 ------------

@@ -3,9 +3,9 @@ DetourCreateProcessWithDll
 
 Create a new process and load a DLL into it..
 
-*DetourCreateProcessWithDll has been deprecated. Use
-[DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx) or
-[DetourCreateProcessWithDlls](DetourCreateProcessWithDlls)
+*`DetourCreateProcessWithDll` has been **deprecated**. Use
+[`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx) or
+[`DetourCreateProcessWithDlls`](DetourCreateProcessWithDlls)
 instead.*
 
 Definition
@@ -66,14 +66,13 @@ Parameters
 
 *pfCreateProcessW*
 :   Pointer to program specific replacement for the CreateProcess API,
-    or NULL if the standard CreateProcess API should be used to create
+    or `NULL` if the standard CreateProcess API should be used to create
     the new process.
 
 Return value
 ------------
 
-Returns `TRUE` if the new process was created; otherwise returns
-`FALSE`.
+Returns `TRUE` if the new process was created; otherwise returns `FALSE`.
 
 Error codes
 -----------
@@ -100,7 +99,7 @@ import table will contain a reference to function ordinal \#1 exported
 from the detour DLL.
 
 **Note:** The new process will fail to start if the detour DLL does not
-export [DetourFinishHelperProcess](DetourFinishHelperProcess) as
+export [`DetourFinishHelperProcess`](DetourFinishHelperProcess) as
 export ordinal \#1.
 
 After the detour DLL has been loaded, it should reverse changes to the

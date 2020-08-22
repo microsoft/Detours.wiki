@@ -25,8 +25,8 @@ Parameters
 *fRetain*
 :   Specifies whether trampoline memory allocation regions should be
     retained (and reused) after all of the trampolines in the region
-    have been released. If this parameter is set to **TRUE**, these
-    regions will be retained. If this parameter is set to **FALSE**,
+    have been released. If this parameter is set to `TRUE`, these
+    regions will be retained. If this parameter is set to `FALSE`,
     then region will not be retained.
 
 Remarks

@@ -27,13 +27,13 @@ Parameters
 :   Pointer to the detour function.
 
 *ppRealTrampoline*
-:   Variable to receive the address of the trampoline.
+:   Variable to optionally receive the address of the trampoline.
 
 *ppRealTarget*
-:   Variable to receive the final address of the target function.
+:   Variable to optionally receive the final address of the target function.
 
 *ppRealDetour*
-:   Variable to receive the final address of the detour function.
+:   Variable to optionally receive the final address of the detour function.
 
 Return value
 ------------
@@ -47,7 +47,7 @@ Error codes
 :   The function referenced is too small to be detoured.
 
 **ERROR\_INVALID\_HANDLE**
-:   The ppPointer parameter is null or points to a null pointer.
+:   The `ppPointer` parameter is `NULL or points to a `NULL` pointer.
 
 **ERROR\_INVALID\_OPERATION**
 :   No pending transaction exists.
@@ -60,8 +60,8 @@ Remarks
 
 `DetourAttachEx` attaches a detour to a target function and retrieves
 additional detail about the ultimate target as part of the current
-transaction opened by the
-[DetourTransactionBegin](DetourTransactionBegin) API.
+transaction opened by the [`DetourTransactionBegin`](DetourTransactionBegin)
+API.
 
 For more information on using Detours to intercept function calls, see
 [Interception of Binary Functions](OverviewInterception) or [Using

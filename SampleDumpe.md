@@ -8,5 +8,5 @@ Source is located in the [/samples/dumpe](https://github.com/microsoft/Detours/t
 Uses
 ----
 
-[DetourEnumerateExports](DetourEnumerateExports),
-[DetourGetEntryPoint](DetourGetEntryPoint).
+[`DetourEnumerateExports`](DetourEnumerateExports),
+[`DetourGetEntryPoint`](DetourGetEntryPoint).

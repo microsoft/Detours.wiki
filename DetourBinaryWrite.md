@@ -31,11 +31,10 @@ Remarks
 -------
 
 `DetourBinaryWrite` writes the updated binary, opened by
-[DetourBinaryOpen](DetourBinaryOpen), to a file.
+[`DetourBinaryOpen`](DetourBinaryOpen), to a file.
 
 For more information on binary editing with Detours, see [Payloads and
-DLL Import Editing](OverviewPayloads) in the [Detours
-Overview](Home).
+DLL Import Editing](OverviewPayloads) in the [Detours Overview](Home).
 
 Related Samples
 ---------------

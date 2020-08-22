@@ -21,23 +21,22 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to binary opened by
-    [`DetourBinaryOpen`](DetourBinaryOpen) .
+:   Pointer to binary opened by [`DetourBinaryOpen`](DetourBinaryOpen).
 
 *pContext*
 :   Program specific context pointer to be passed unmodified to each
     callback function.
 
-*pfByway*
+[*pfByway*](DetourBinaryBywayCallback)
 :   Callback function called before each module in the import table.
 
-*pfFile*
+[*pfFile*](DetourBinaryFileCallback)
 :   Callback function called once for each module in the import table.
 
-*pfSymbol*
+[*pfSymbol*](DetourBinarySymbolCallback)
 :   Callback function called once for each symbol in the import table.
 
-*pfCommit*
+[*pfCommit*](DetourBinaryCommitCallback)
 :   Callback function called at the end of the import table if there
     have been no errors.
 
@@ -50,9 +49,9 @@ Remarks
 -------
 
 `DetourBinaryEditImports` edits the import tables of a binary opened by
-[`         DetourBinaryOpen`](DetourBinaryOpen). Detours stores
+[`DetourBinaryOpen`](DetourBinaryOpen). Detours stores
 edits in a reversible format using a Detours payload. The
-[`         DetourBinaryResetImports`](DetourBinaryResetImports)
+[`DetourBinaryResetImports`](DetourBinaryResetImports)
 function can be used to remove the edits.
 
 `DetourBinaryEditImports` walks sequentially through the import table of
@@ -103,8 +102,7 @@ callbacks:
 -   `CommitCallback               (...)`
 
 For more information on binary editing with Detours, see [Payloads and
-DLL Import Editing](OverviewPayloads) in the [Detours
-Overview](Home).
+DLL Import Editing](OverviewPayloads) in the [Detours Overview](Home).
 
 **Note:** Each DLL inserted as a byway must export a function with
 ordinal \#1. If the export table for the DLL does not export a function

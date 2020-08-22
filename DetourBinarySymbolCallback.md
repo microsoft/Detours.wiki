@@ -2,8 +2,7 @@ PF\_DETOUR\_BINARY\_SYMBOL\_CALLBACK
 ====================================
 
 Pointer to function called once for each symbol while editing an import
-table using the
-[DetourBinaryEditImports](DetourEnumerateExports) API.
+table using the [`DetourBinaryEditImports`](DetourEnumerateExports) API.
 
 Definition
 ----------
@@ -24,8 +23,8 @@ Parameters
 ----------
 
 *pContext*
-:   Unmodified program specific context pointer passed as pContext
-    argument to [DetourBinaryEditImports](DetourBinaryEditImports).
+:   Unmodified program specific context pointer passed as `pContext`
+    argument to [`DetourBinaryEditImports`](DetourBinaryEditImports).
 
 *nOrigOrdinal*
 :   Import ordinal listed in original import table.

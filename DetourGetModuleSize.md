@@ -22,7 +22,7 @@ Return value
 ------------
 
 Returns the size of the module in bytes, if it can be determined;
-otherwise, returns 0.
+otherwise, returns `0`.
 
 Error codes
 -----------

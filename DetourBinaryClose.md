@@ -16,7 +16,7 @@ Parameters
 ----------
 
 *pBinary*
-:   Pointer to the binary opened by [DetourBinaryOpen](DetourBinaryOpen).
+:   Pointer to the binary opened by [`DetourBinaryOpen`](DetourBinaryOpen).
 
 Return value
 ------------
@@ -27,11 +27,10 @@ Remarks
 -------
 
 `DetourBinaryClose` closes the binary opened for editing by
-[DetourBinaryOpen](DetourBinaryOpen).
+[`DetourBinaryOpen`](DetourBinaryOpen).
 
 For more information on binary editing with Detours, see [Payloads and
-DLL Import Editing](OverviewPayloads) in the [Detours
-Overview](Home).
+DLL Import Editing](OverviewPayloads) in the [Detours Overview](Home).
 
 Related Samples
 ---------------

@@ -4,8 +4,7 @@ DetourCreateProcessWithDlls
 Create a new process and load DLLs into it. Chooses the appropriate
 32-bit or 64-bit DLL based on the target process.
 
-Replaces
-[DetourCreateProcessWithDll](DetourCreateProcessWithDll).
+Replaces [`DetourCreateProcessWithDll`](DetourCreateProcessWithDll).
 
 Definition
 ----------
@@ -74,14 +73,13 @@ Parameters
 
 *pfCreateProcessW*
 :   Pointer to program specific replacement for the CreateProcess API,
-    or NULL if the standard CreateProcess API should be used to create
+    or `NULL` if the standard CreateProcess API should be used to create
     the new process.
 
 Return value
 ------------
 
-Returns `TRUE` if the new process was created; otherwise returns
-`FALSE`.
+Returns `TRUE` if the new process was created; otherwise returns `FALSE`.
 
 Error codes
 -----------

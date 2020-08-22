@@ -9,9 +9,9 @@ Source is located in the [/samples/traceser](https://github.com/microsoft/Detour
 Uses
 ----
 
-[DetourAttach](DetourAttach),
-[DetourCreateProcessWithDllEx](DetourCreateProcessWithDllEx),
-[DetourDetach](DetourDetach),
-[DetourTransactionBegin](DetourTransactionBegin),
-[DetourTransactionCommit](DetourTransactionCommit),
-[DetourUpdateThread](DetourUpdateThread).
+[`DetourAttach`](DetourAttach),
+[`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx),
+[`DetourDetach`](DetourDetach),
+[`DetourTransactionBegin`](DetourTransactionBegin),
+[`DetourTransactionCommit`](DetourTransactionCommit),
+[`DetourUpdateThread`](DetourUpdateThread).

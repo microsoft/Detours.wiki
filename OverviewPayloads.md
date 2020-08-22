@@ -59,20 +59,20 @@ application's import table, the user's DLL is always the first DLL to
 run in the application's address space.
 
 Detours provides APIs for editing import tables
-([DetourBinaryEditImports](DetourBinaryEditImports)), adding
-payloads ([DetourBinarySetPayload](DetourBinarySetPayload)),
+([`DetourBinaryEditImports`](DetourBinaryEditImports)), adding
+payloads ([`DetourBinarySetPayload`](DetourBinarySetPayload)),
 enumerating payloads
-([DetourBinaryEnumeratePayloads](DetourBinaryEnumeratePayloads)),
+([`DetourBinaryEnumeratePayloads`](DetourBinaryEnumeratePayloads)),
 and removing payloads
-([DetourBinaryPurgePayloads](DetourBinaryPurgePayloads)).
+([`DetourBinaryPurgePayloads`](DetourBinaryPurgePayloads)).
 Detours also provides APIs for enumerating the binary files mapped into
 an address space
-([DetourEnumerateModules](DetourEnumerateModules)) and locating
+([`DetourEnumerateModules`](DetourEnumerateModules)) and locating
 payloads within those mapped binaries
-([DetourFindPayload](DetourFindPayload)). Each payload is
+([`DetourFindPayload`](DetourFindPayload)). Each payload is
 identified by a 128-bit globally unique identifier (GUID). Payloads can
 be used to attach per-application configuration data to application
 binaries.
 
 Payloads can be copied directly into a target process using the
-[DetourCopyPayloadToProcess](DetourCopyPayloadToProcess) API.
+[`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess) API.

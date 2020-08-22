@@ -34,7 +34,7 @@ Remarks
 
 `DetourUpdateThread` enlists the specified thread for update when the
 current transaction, opened by the
-[DetourTransactionBegin](DetourTransactionBegin) API, commits.
+[`DetourTransactionBegin`](DetourTransactionBegin) API, commits.
 
 When a detour transaction commits, Detours insures that all threads
 enlisted in the transaction via the `DetourUpdateThread` API are updated

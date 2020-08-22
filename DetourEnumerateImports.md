@@ -56,7 +56,7 @@ Remarks
 -------
 
 If you need a pointer into the [Import Address Table](https://docs.microsoft.com/en-us/windows/win32/debug/pe-format#import-address-table)
-("IAT"), you should use the [DetourEnumerateImportsEx](DetourEnumerateImportsEx).
+("IAT"), you should use the [`DetourEnumerateImportsEx`](DetourEnumerateImportsEx).
 
 Related Samples
 ---------------

@@ -2,7 +2,7 @@ PF\_DETOUR\_IMPORT\_FILE\_CALLBACK
 ==================================
 
 Pointer to function called once for each file enumerated by
-[DetourEnumerateImports](DetourEnumerateImports).
+[`DetourEnumerateImports`](DetourEnumerateImports).
 
 Definition
 ----------
@@ -18,16 +18,15 @@ Parameters
 ----------
 
 *pContext*
-:   Umodified program specific context pointer passed as pContext
-    argument to
-    [DetourEnumerateImports](DetourEnumerateImports).
+:   Unmodified program specific context pointer passed as `pContext`
+    argument to [`DetourEnumerateImports`](DetourEnumerateImports).
 
 *hModule*
-:   Module handle within the process of the imported file. NULL to
+:   Module handle within the process of the imported file. `NULL` to
     indicate end of enumeration.
 
 *pszName*
-:   Name of imported file. NULL to indicate end of enumeration.
+:   Name of imported file. `NULL` to indicate end of enumeration.
 
 Return value
 ------------

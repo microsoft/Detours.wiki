@@ -14,8 +14,7 @@ The trace samples log their output through the
 [syelogd.exe](SampleSyelog) daemon and hook `CreateProcessW` to load
 themselves into any child processes. For example, typing
 `withdll -d:traceapi.dll cmd.exe` will create a command shell under
-which all processes log their API calls through
-[traceapi.dll](SampleTraceapi).
+which all processes log their API calls through [traceapi.dll](SampleTraceapi).
 
 ### Detours includes the following samples:
 
