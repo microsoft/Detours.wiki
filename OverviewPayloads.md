@@ -16,15 +16,16 @@ edits at any time in the future.
 
 ------------------------------------------------------------------------
 
-Figure 3 shows the basic structure of a Windows Portable Executable (PE)
-binary file. The PE format for Windows binaries is an extension of COFF
-(the Common Object File Format). A Windows binary consists of a DOS
-compatible header, a PE header, a text section containing program code,
-a data section containing initialized data, an import table listing any
-imported DLLS and functions, an export table listing functions exported
-by the code, and debug symbols. With the exception of the two headers,
-each of the other sections of the file is optional and may not exist in
-a given binary.
+**Figure 3** shows the basic structure of a Windows Portable Executable (PE)
+binary file. The [PE format](https://docs.microsoft.com/en-us/windows/win32/debug/pe-format)
+ for Windows binaries is an extension of COFF
+(the [Common Object File Format](https://docs.microsoft.com/en-us/windows/win32/debug/pe-format#coff-file-header-object-and-image)).
+A Windows binary consists of a DOS compatible header, a PE header, a text
+section containing program code, a data section containing initialized data,
+an import table listing any imported DLLS and functions, an export table
+listing functions exported by the code, and debug symbols. With the exception
+of the two headers, each of the other sections of the file is optional and may
+not exist in a given binary.
 
 ------------------------------------------------------------------------
 
@@ -35,7 +36,7 @@ a given binary.
 ------------------------------------------------------------------------
 
 To modify a Windows binary, Detours creates a new `.detours` section
-between the export table and the debug symbols, as shown in Figure 4.
+between the export table and the debug symbols, as shown in **Figure 4**.
 Note that debug symbols must always reside last in a Windows binary. The
 new section contains a detours header record and a copy of the original
 PE header. If modifying the import table, Detours creates the new import
@@ -44,7 +45,7 @@ header to point to the new import table. Finally, Detours writes any
 user payloads at the end of the `.detours` section and appends the debug
 symbols to finish the file. Detours can reverse modifications to the
 Windows binary by restoring the original PE header from the `.detours`
-section and removing the `.detours` section. Figure 4 shows the format
+section and removing the `.detours` section. **Figure 4** shows the format
 of a Detours-modified Windows binary.
 
 Creating a new import table serves two purposes. First, it preserves the
