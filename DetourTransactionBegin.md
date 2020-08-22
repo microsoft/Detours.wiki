@@ -11,14 +11,14 @@ LONG DetourTransactionBegin(VOID);
 Return value
 ------------
 
-Returns NO\_ERROR if successful; otherwise returns
-ERROR\_INVALID\_OPERATION.
+Returns **NO\_ERROR** if successful; otherwise returns
+**ERROR\_INVALID\_OPERATION**.
 
 Error codes
 -----------
 
 **ERROR\_INVALID\_OPERATION**
-:   A pending transaction alrady exists.
+:   A pending transaction already exists.
 
 Remarks
 -------
