@@ -41,7 +41,7 @@ virtual memory required for the process.
 
 To avoid these DLL-relocation collisions, Detours is programmed to avoid
 placing any trampolines in region of memory called the "system region".
-By default, this region is from 0x70000000 to 0x80000000. Call
+By default, this region is from `0x70000000` to `0x80000000`. Call
 [DetourSetSystemRegionLowerBound](DetourSetSystemRegionLowerBound)
 and
 [DetourSetSystemRegionUpperBound](DetourSetSystemRegionUpperBound)
