@@ -21,5 +21,10 @@ Parameters
 Return value
 ------------
 
-Handle to the containing module or NULL if the address doesn't reside in
+Handle to the containing module or `NULL` if the address doesn't reside in
 a loaded PE binary.
+
+Related Samples
+---------------
+
+[Tryman](SampleTryman)
