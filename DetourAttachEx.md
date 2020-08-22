@@ -38,7 +38,7 @@ Parameters
 Return value
 ------------
 
-Returns NO\_ERROR if successful; otherwise, returns an error code.
+Returns **NO\_ERROR** if successful; otherwise, returns an error code.
 
 Error codes
 -----------
@@ -66,3 +66,8 @@ transaction opened by the
 For more information on using Detours to intercept function calls, see
 [Interception of Binary Functions](OverviewInterception) or [Using
 Detours](OverviewUsing) in the [Detours Overview](Home).
+
+Related Samples
+---------------
+
+[dynamic_alloc](SampleDynamicAlloc), [Tracebld](SampleTracebld).
