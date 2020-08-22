@@ -39,15 +39,17 @@ process; otherwise, returns `FALSE`.
 Error codes
 -----------
 
-On failure, `DetourCopyPayloadToProcess` will return FALSE. Extended
-error code information may be retrieved by calling `GetLastError`.
+On failure, `DetourCopyPayloadToProcess` will return `FALSE`. Extended
+error code information may be retrieved by calling 
+[`GetLastError`](https://docs.microsoft.com/en-us/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror).
 
 Remarks
 -------
 
 `DetourCopyPayloadToProcess` allocated a region of memory in the target
-process using the `VirtualAllocEx` API. It then uses the
-WriteProcessMemory API to create an artificial PE binary module in the
+process using the [`VirtualAllocEx`](https://docs.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualallocex)
+API. It then uses the [`WriteProcessMemory`](https://docs.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-writeprocessmemory)
+API to create an artificial PE binary module in the
 target memory. In the artificial module, `DetourCopyPayloadToProcess`
 creates a `.detours` section with the specified payload data.
 
