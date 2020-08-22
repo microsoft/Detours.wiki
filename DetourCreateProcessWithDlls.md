@@ -36,10 +36,10 @@ Parameters
 *lpCommandLine*
 :   Command line as defined for CreateProcess API.
 
-*lpProcessAttributes*
+[*lpProcessAttributes*](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/legacy/aa379560(v=vs.85))
 :   Process attributes as defined for CreateProcess API.
 
-*lpThreadAttributes*
+[*lpThreadAttributes*](https://docs.microsoft.com/en-us/previous-versions/windows/desktop/legacy/aa379560(v=vs.85))
 :   Thread attributes as defined for CreateProcess API.
 
 *bInheritHandles*
@@ -54,10 +54,10 @@ Parameters
 *lpCurrentDirectory*
 :   Process current directory as defined for CreateProcess API.
 
-*lpStartupInfo*
+[*lpStartupInfo*](https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/ns-processthreadsapi-startupinfow)
 :   Process startup information as defined for CreateProcess API.
 
-*lpProcessInformation*
+[*lpProcessInformation*](https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/ns-processthreadsapi-process_information)
 :   Process handle information as defined for CreateProcess API.
 
 *nDlls*
