@@ -47,5 +47,6 @@ Detours](OverviewUsing) in the [Detours Overview](Home).
 
 Related Samples
 ---------------
-
-[Slept](SampleSlept), [Tracebld](SampleTracebld).
+[Disas](SampleDisas), [Dtest](SampleDtest),
+[Slept](SampleSlept), [Tracebld](SampleTracebld),
+[Tryman](SampleTryman).
