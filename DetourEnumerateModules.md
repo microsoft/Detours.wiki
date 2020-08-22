@@ -16,13 +16,14 @@ Parameters
 ----------
 
 *hModuleLast*
-:   The handle of the last module enumerated. Pass NULL to start
+:   The handle of the last module enumerated. Pass `NULL` to start
     enumeration for the beginning of the process.
 
 Return value
 ------------
 
-Handle to the next module loaded in a process.
+Handle to the next module loaded in a process, or `NULL` if the enumeration
+is complete.
 
 Remarks
 -------
@@ -39,5 +40,7 @@ Related Samples
 ---------------
 
 [Disas](SampleDisas), [Einst](SampleEinst),
+[FindFunc](SampleFindFunc),
 [Tracebld](SampleTracebld), [Tracelnk](SampleTracelnk),
-[Tracereg](SampleTracereg).
+[Tracereg](SampleTracereg),
+[Tryman](SampleTryman),
