@@ -33,8 +33,8 @@ Parameters
 Return value
 ------------
 
-Returns TRUE if the payload was successfully copied to the target
-process.
+Returns `TRUE` if the payload was successfully copied to the target
+process; otherwise, returns `FALSE`.
 
 Error codes
 -----------
