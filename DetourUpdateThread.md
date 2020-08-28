@@ -17,6 +17,9 @@ Parameters
 
 *hThread*
 :   The handle of the thread to be updated with the pending transaction.
+    If `hThread` is equal to the current threads pseudo handle
+    (as returned by [`GetCurrentThread()`](https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getcurrentthread))
+    no action is performed and **NO\_ERROR** is returned.
 
 Return value
 ------------
