@@ -48,6 +48,9 @@ Threads not enlisted in the transaction are not updated when the
 transaction commits. As a result, they may attempt to execute an illegal
 combination of old and new code.
 
+Calling `DetourUpdateThread` with a non-pseudo handle to the current thread 
+is currently unsupported and will result in application hangs.
+
 For more information on using Detours to intercept function calls, see
 [Interception of Binary Functions](OverviewInterception) or [Using
 Detours](OverviewUsing) in the [Detours Overview](Home).
