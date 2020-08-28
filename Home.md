@@ -1,8 +1,8 @@
 Microsoft Research Detours Package Overview
 ===========================================
 
-Detours is a library for intercepting binary functions on ARM, x86, x64,
-and IA64 machines. Detours is most commonly used to intercept Win32
+Detours is a library for intercepting binary functions on `ARM`, `ARM64`, `X86`, `X64`,
+and `IA64` machines. Detours is most commonly used to intercept Win32
 APIs calls within an application, such as to add debugging
 instrumentation. Interception code is applied dynamically at runtime.
 Detours replaces the first few instructions of the *target function*
