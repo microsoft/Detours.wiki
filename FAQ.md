@@ -51,11 +51,21 @@ You need to build a version of `detours.lib` for your C/C++ compiler. The steps 
     
     b. To build detours and the samples, change to the `detours` directory and run the `nmake` command.
 
-5. If the build succeeded you should now have a `lib.<ARCH>` directory, where <ARCH> is the target architecture you are compiling for.
+5. A `lib.<ARCH>` directory should now exist, containing the Detours static library, where `<ARCH>` is the target architecture you are compiling for. The `include` directory will also be generated during the build, it contains the headers for the library. 
    
-    > C:\src\detour> dir /b *.x64 <br/>
+    > C:\detours> dir /b *.x64 <br/>
     > bin.X64 <br/>
-    > lib.X64
+    > lib.X64 <br/>
+    > <br/>
+    > C:\detours> dir /b lib.X64 <br/>
+    > detours.lib <br/>
+    > detours.pdb <br/>
+    > syelog.lib <br/>
+    > <br/>
+    > C:\detours> dir /b include <br/>
+    > detours.h <br/>
+    > detver.h <br/>
+    > syelog.h <br/>
 
 Running with Detours
 --------------------
