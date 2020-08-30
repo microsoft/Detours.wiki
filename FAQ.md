@@ -39,9 +39,23 @@ with Detours is covered in one of the included samples.
 
 ### *Where can I find `detours.lib` and `detours.h`?*
 
-You need to build a version of `detours.lib` for your C/C++ compiler in
-the `detours/src` directory by typing `nmake` either in the `detours`
-directory or in the `detours/src` directory.
+You need to build a version of `detours.lib` for your C/C++ compiler. The steps to build detours are: 
+
+1. [Initialize the Microsoft C++ toolset command line environment](https://docs.microsoft.com/en-us/cpp/build/building-on-the-command-line?view=vs-2019) for the architecture you are targeting. 
+
+2. Clone the Detours repository: `git clone https://github.com/microsoft/Detours.git`
+
+3. Build with [`nmake`](https://docs.microsoft.com/en-us/cpp/build/reference/running-nmake)
+
+    a. To build just the detours library, change to the `detours/src` directory and run the `nmake` command.
+    
+    b. To build detours and the samples, change to the `detours` directory and run the `nmake` command.
+
+5. If the build succeeded you should now have a `lib.<ARCH>` directory, where <ARCH> is the target architecture you are compiling for.
+   
+    > C:\src\detour> dir /b *.x64 <br/>
+    > bin.X64 <br/>
+    > lib.X64
 
 Running with Detours
 --------------------
