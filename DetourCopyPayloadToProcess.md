@@ -10,7 +10,7 @@ Definition
 BOOL DetourCopyPayloadToProcess(
     _In_                     HANDLE hProcess,
     _In_                     REFGUID rguid,
-    _In_reads_bytes_(cbData) PVOID pvData,
+    _In_reads_bytes_(cbData) LPCVOID pvData,
     _In_                     DWORD cbData
 );
 ```

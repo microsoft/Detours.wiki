@@ -11,9 +11,9 @@ _Writable_bytes_(*pcbData)
 _Readable_bytes_(*pcbData)
 _Success_(return != NULL)
 PVOID DetourFindPayload(
-    _In_opt_ HMODULE hModule,
-    _In_     REFGUID rguid,
-    _Out_    DWORD * pcbData
+    _In_opt_  HMODULE hModule,
+    _In_      REFGUID rguid,
+    _Out_opt_ DWORD  *pcbData
 );
 ```
 
@@ -21,7 +21,7 @@ Parameters
 ----------
 
 *hModule*
-:   Module holding the payload specified payload.
+:   Module holding the specified payload.
 
 *rguid*
 :   `GUID` of the specified payload.

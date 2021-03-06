@@ -69,10 +69,13 @@ Detours also provides APIs for enumerating the binary files mapped into
 an address space
 ([`DetourEnumerateModules`](DetourEnumerateModules)) and locating
 payloads within those mapped binaries
-([`DetourFindPayload`](DetourFindPayload)). Each payload is
+([`DetourFindPayload`](DetourFindPayload)). It's also possible to find
+payloads in a remote process using
+[DetourFindRemotePayload](DetourFindRemotePayload). Each payload is
 identified by a 128-bit globally unique identifier (GUID). Payloads can
 be used to attach per-application configuration data to application
 binaries.
 
 Payloads can be copied directly into a target process using the
-[`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess) API.
+[`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess) or
+[DetourCopyPayloadToProcessEx](DetourCopyPayloadToProcessEx) API.

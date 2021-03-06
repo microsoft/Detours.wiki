@@ -32,6 +32,7 @@ which all processes log their API calls through [traceapi.dll](SampleTraceapi).
 | [FindFunc](SampleFindFunc)          | Detours a function using [[DetourFindFunction]] to find the function using debug symbols. |
 | [Impmunge](SampleImpmunge)          | Modifies all of the entries in a binary's imports table. |
 | [Member](SampleMember)              | Demonstrates how to detour a class member function.      |
+| [Payload](SamplePayload)            | Demonstrates various ways to use payloads to communicate information at runtime. |
 | [Region](SampleRegion)              | Demonstrates how to change the region of memory off limits for trampolines. |
 | [Setdll](SampleSetdll)              | Adds a DLL to the import table of any binary (a `.DLL` or `.EXE` for example)   |
 | [Simple](SampleSimple)              | Modifies the [`Sleep`](https://docs.microsoft.com/en-us/windows/win32/api/synchapi/nf-synchapi-sleep) API to record the number of ticks spent sleeping. | 

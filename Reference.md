@@ -38,6 +38,7 @@ APIs For Accessing Loaded Binaries and Payloads
 -   [`DetourEnumerateImportEx`](DetourEnumerateImportsEx)
 -   [`DetourFindPayload`](DetourFindPayload)
 -   [`DetourFindPayloadEx`](DetourFindPayloadEx)
+-   [`DetourFindRemotePayload`](DetourFindRemotePayload)
 -   [`DetourGetContainingModule`](DetourGetContainingModule)
 -   [`DetourGetSizeOfPayloads`](DetourGetSizeOfPayloads)
 
@@ -61,6 +62,7 @@ APIs For Inserting DLLs and Payloads Into New Processes
 -   [`DetourCreateProcessWithDllEx`](DetourCreateProcessWithDllEx)
 -   [`DetourCreateProcessWithDlls`](DetourCreateProcessWithDlls)
 -   [`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess)
+-   [`DetourCopyPayloadToProcessEx`](DetourCopyPayloadToProcessEx)
 -   [`DetourFinishHelperProcess`](DetourFinishHelperProcess)
 -   [`DetourIsHelperProcess`](DetourIsHelperProcess)
 -   [`DetourRestoreAfterWith`](DetourRestoreAfterWith)

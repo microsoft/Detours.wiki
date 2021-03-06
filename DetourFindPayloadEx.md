@@ -11,8 +11,8 @@ _Writable_bytes_(*pcbData)
 _Readable_bytes_(*pcbData)
 _Success_(return != NULL)
 PVOID DetourFindPayloadEx(
-    _In_     REFGUID rguid,
-    _Out_    DWORD * pcbData
+    _In_      REFGUID rguid,
+    _Out_opt_ DWORD  *pcbData
 );
 ```
 
@@ -52,8 +52,8 @@ after the function has returned by calling
 
 Remarks
 -------
-Where [`DetourFindPayload`](DetourFindPayLoad) takes a module to search for the payload
-in, `DetourFindPayLoadEx` instead enumerates over ever module in the process,
+Where [`DetourFindPayload`](DetourFindPayload) takes a module to search for the payload
+in, `DetourFindPayloadEx` instead enumerates over every module in the process,
 searching for the specified payload.
 
 `DetourFindPayloadEx` returns the address of the specified payload within
@@ -68,4 +68,4 @@ Overview](Home).
 Related Samples
 ---------------
 
-[Einst](SampleEinst), [Tracebld](SampleTracebld).
+[Einst](SampleEinst), [Payload](SamplePayload), [Tracebld](SampleTracebld).
