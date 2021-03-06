@@ -71,11 +71,11 @@ an address space
 payloads within those mapped binaries
 ([`DetourFindPayload`](DetourFindPayload)). It's also possible to find
 payloads in a remote process using
-[DetourFindRemotePayload](DetourFindRemotePayload). Each payload is
+[`DetourFindRemotePayload`](DetourFindRemotePayload). Each payload is
 identified by a 128-bit globally unique identifier (GUID). Payloads can
 be used to attach per-application configuration data to application
 binaries.
 
 Payloads can be copied directly into a target process using the
 [`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess) or
-[DetourCopyPayloadToProcessEx](DetourCopyPayloadToProcessEx) API.
+[`DetourCopyPayloadToProcessEx`](DetourCopyPayloadToProcessEx) API.
