@@ -48,7 +48,7 @@ Remarks
 -------
 
 `DetourCopyPayloadToProcessEx` operates like
-[DetoursCopyPayloadToProcess](DetoursCopyPayloadToProcess) but returns a
+[`DetourCopyPayloadToProcess`](DetourCopyPayloadToProcess) but returns a
 pointer to the payload in the remote process, so that code may further
 read or write to the payload using `ReadProcessMemory` or
 [`WriteProcessMemory`](https://docs.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-writeprocessmemory).

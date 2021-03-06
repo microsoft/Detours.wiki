@@ -11,7 +11,7 @@ APIs For Detouring Target Functions
 -   [`DetourUpdateThread`](DetourUpdateThread)
 -   [`DetourAttach`](DetourAttach)
 -   [`DetourAttachEx`](DetourAttachEx)
--   [`DetourAllocateRegionWithinJumpBounds`](DetourAllocateRegionWithinJumpBounds).
+-   [`DetourAllocateRegionWithinJumpBounds`](DetourAllocateRegionWithinJumpBounds)
 -   [`DetourDetach`](DetourDetach)
 -   [`DetourSetIgnoreTooSmall`](DetourSetIgnoreTooSmall)
 -   [`DetourSetRetainRegions`](DetourSetRetainRegions)
