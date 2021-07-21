@@ -45,7 +45,7 @@ Error codes
 Remarks
 -------
 
-**Warning**: The variable pointed to by the `ppPointer` argument must be alive for the duration of the transaction, that is until [`DetourTransactionCommit`](DetourTransactionCommit), [`DetourTransactionCommitEx`](DetourTransactionCommitEx) or [`DetourTransactionAbort`](DetourTransactionAbort) is called.
+**Warning**: The variable pointed to by the `ppPointer` argument must remain alive for the duration of the transaction, that is until [`DetourTransactionCommit`](DetourTransactionCommit), [`DetourTransactionCommitEx`](DetourTransactionCommitEx) or [`DetourTransactionAbort`](DetourTransactionAbort) is called.
 
 
 `DetourAttach` attaches a detour to a target function as part of the
