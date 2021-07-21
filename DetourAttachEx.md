@@ -21,7 +21,7 @@ Parameters
 ----------
 
 *ppPointer*
-:   Pointer to the target pointer to which the detour will be attached.
+:   Pointer to the target pointer to which the detour will be attached. See the remarks section below for additional considerations.
 
 *pDetour*
 :   Pointer to the detour function.
@@ -57,6 +57,8 @@ Error codes
 
 Remarks
 -------
+
+**Warning**: The variable pointed to by the `ppPointer` argument must remain alive for the duration of the transaction, that is until [`DetourTransactionCommit`](DetourTransactionCommit), [`DetourTransactionCommitEx`](DetourTransactionCommitEx) or [`DetourTransactionAbort`](DetourTransactionAbort) is called.
 
 `DetourAttachEx` attaches a detour to a target function and retrieves
 additional detail about the ultimate target as part of the current
