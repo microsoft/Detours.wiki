@@ -112,7 +112,7 @@ using the Detours package.
 The Windbg can single step or break on exceptions in process startup.
 Windbg is available in the "Debugging Tools for Windows" download from
 on
-[www.microsoft.com](http://msdn.microsoft.com/en-us/windows/hardware/gg463009).
+[msdn.microsoft.com](http://msdn.microsoft.com/en-us/windows/hardware/gg463009).
 For example, you can use the command line:
 
 `windbg -o withdll.exe -d:mydll.dll myexe.exe`
